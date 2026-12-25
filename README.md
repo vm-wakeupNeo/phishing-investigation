@@ -1,74 +1,40 @@
-# Phishing Investigation — sample-3611
+# Phishing Investigations
 
-Investigazione statica di un’email di phishing che impersona Amazon, con analisi di header, autenticazione, contenuto, link, reputazione e IOC.
+Raccolta di investigazioni statiche su email di phishing: analisi di header, autenticazione, contenuto, link, reputazione e IOC, con report e documentazione del lavoro svolto.
 
-## Panoramica
+## Organizzazione della repo
 
-- **Campione:** `sample-3611.eml`
-- **Fonte:** [rf-peixoto/phishing_pot](https://github.com/rf-peixoto/phishing_pot), repository pubblico che raccoglie campioni reali di phishing per ricercatori e sviluppatori di soluzioni di detection.
-- **Data dell’email:** 15 dicembre 2023
-- **Data dell’investigazione:** 23 dicembre 2026
-- **Ambiente:** Kali Linux (VM su UTM); hash verificato anche su macOS.
-- **Verdetto:** phishing.
-- **Azione consigliata:** block del mittente/link specifici e report dell’abuso.
-- **MITRE ATT&CK:** T1566.002 — Spearphishing Link.
-
-Il destinatario nel campione è già anonimizzato come `phishing@pot`. Il messaggio si presenta come Amazon Help Center, ma proviene da un dominio estraneo; SPF e DKIM risultano validi per l’infrastruttura di invio e non allineati con il From, quindi DMARC fallisce. I link visibili come Amazon puntano a un dominio di tracciamento.
-
-## Contenuti della repo
+- `samples/` raccoglie i campioni email analizzati, in copia defanged e con token redatti.
+- Ogni investigazione ha una cartella dedicata con il nome del campione, per esempio `sample-3611/`.
+- Nella cartella di ogni investigazione si trovano il report PDF, la versione Markdown, gli script utilizzati, i transcript da terminale sanitizzati e gli eventuali dati estratti.
 
 ```text
 .
 ├── README.md
-├── report/
-│   ├── Phishing Investigation — sample-3611.pdf
-│   └── phishing-investigation-sample-3611.md
-├── sample/
+├── samples/
 │   └── sample-3611.eml
-├── scripts/
-│   └── estrai_url.py
-├── data/
-│   └── url3611.txt
-└── transcripts/
+└── sample-3611/
+    ├── README.md
+    ├── Phishing Investigation — sample-3611.pdf
+    ├── phishing-investigation-sample-3611.md
+    ├── estrai_url.py
+    ├── url3611.txt
     ├── phishing_investigation
     └── phishing_continue
 ```
 
-- `report/` contiene il write-up completo in PDF e Markdown.
-- `sample/sample-3611.eml` è una copia **defanged e con token redatti** del campione, pubblicata solo per analisi difensiva.
-- `scripts/estrai_url.py` estrae gli URL dalle parti testuali di un file EML e li stampa defanged.
-- `data/url3611.txt` contiene l’inventario degli URL in forma defanged e con token redatti.
-- `transcripts/` contiene le registrazioni da terminale in versione sanitizzata/defanged.
+## Investigazioni
 
-## IOC
+| Campione | Data investigazione | Descrizione | Verdetto |
+|---|---|---|---|
+| [sample-3611](sample-3611/) | 23 dicembre 2026 | Email che impersona Amazon Help Center; SPF/DKIM non allineati con il From, DMARC fail e link mascherati verso un dominio di tracciamento. | Phishing |
 
-| Indicatore | Tipo |
-|---|---|
-| `amz@fareast[.]com[.]sg` | mittente |
-| `77[.]32[.]148[.]40` | IP di invio, infrastruttura condivisa Brevo |
-| `chdgiei[.]r[.]bh[.]d[.]sendibt3[.]com` | dominio dei link |
-| `efb20b84b41776dbc0038a5279e07ab6e1a3768f95ff41afcd06a51777aa7c6f` | SHA-256 del campione originale |
+## Fonte dei campioni
 
-## Riproduzione in sicurezza
+Il campione `sample-3611.eml` proviene da [rf-peixoto/phishing_pot](https://github.com/rf-peixoto/phishing_pot), repository pubblico che raccoglie campioni reali di phishing per ricercatori e sviluppatori di soluzioni di detection. Il destinatario nel campione è già anonimizzato come `phishing@pot`.
 
-> Non aprire il campione in un client email reale, non cliccare i link, non rispondere e non eseguire allegati o contenuti attivi. Lavora in una VM isolata o in un ambiente di analisi dedicato.
+## Sicurezza e sanitizzazione
 
-Per estrarre gli URL da una copia locale del campione originale ottenuto dalla fonte:
+> Non aprire i campioni in un client email reale, non cliccare i link, non rispondere e non eseguire allegati o contenuti attivi. Lavora in una VM isolata o in un ambiente di analisi dedicato.
 
-```bash
-python3 scripts/estrai_url.py sample-3611.eml > url3611.txt
-cut -d/ -f3 url3611.txt | sort | uniq -c
-```
-
-Lo script stampa gli URL già defanged. La copia EML inclusa in questa repo è già defanged/redatta, quindi il suo hash e l’output completo non coincidono con quelli del campione originale.
-
-## Sanitizzazione
-
-Transcript ed EML pubblicati sono versioni sanitizzate/defanged: dati locali non pertinenti sono stati pseudonimizzati o rimossi, gli URL malevoli non sono cliccabili e i token lunghi di tracciamento, unsubscribe, firma e codice di sicurezza sono stati redatti. L’hash riportato nel report si riferisce al campione originale proveniente da `rf-peixoto/phishing_pot`.
-
-## Limiti
-
-- La destinazione finale dei link non è stata visitata o verificata.
-- Non sono disponibili log per sapere se qualcuno ha cliccato.
-- Le verifiche di reputazione sono state registrate il 23 dicembre 2026 e includevano dati datati; non vanno considerate una fotografia attuale.
-- L’IP e i domini di invio appartengono a infrastruttura condivisa: prima di bloccarli in modo ampio va valutato l’impatto su traffico legittimo.
+Campioni e transcript pubblicati sono versioni sanitizzate/defanged: dati locali non pertinenti sono stati pseudonimizzati o rimossi, gli URL malevoli non sono cliccabili e i token lunghi di tracciamento, unsubscribe, firma e codice di sicurezza sono stati redatti. Gli hash riportati nei report si riferiscono ai campioni originali provenienti dalla fonte; le copie EML incluse in questa repo, essendo defanged/redatte, hanno hash diversi.
