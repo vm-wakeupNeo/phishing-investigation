@@ -5,7 +5,7 @@
 **Data dell’investigazione:** 25 dicembre 2026  
 **Ambiente:** Kali Linux (VM).  
 **Obiettivo:** stabilire con prove se l’email è phishing, estrarre gli indicatori di compromissione (IOC) e proporre un’azione tra block, report e close.  
-**Metodologia:** analisi statica di header, autenticazione, contenuto e link; verifica di reputazione dell’IP di submission tramite VirusTotal e AbuseIPDB. Nessun link è stato cliccato, nessun numero è stato chiamato e nessuna risposta è stata inviata.  
+**Metodologia:** analisi statica di header, autenticazione, contenuto e canale di conversione; verifica di reputazione dell’IP di submission tramite VirusTotal e AbuseIPDB. Nessun numero è stato chiamato e nessuna risposta è stata inviata.  
 **Nota di sicurezza:** gli IOC sono riportati in forma defanged. Il campione pubblicato nella repo è una versione defanged e con identificativi redatti; l’hash sotto si riferisce al file originale ottenuto dalla fonte.
 
 ## 1. Hash del campione
@@ -55,29 +55,11 @@ L’email si presenta come una comunicazione PayPal relativa a un addebito di US
 - Nessun link di pagamento o verifica: l’azione richiesta è telefonare a un numero presente nel messaggio. Questo schema è coerente con callback phishing/vishing, in cui la vittima viene spostata dall’email a una conversazione telefonica controllata dall’attaccante.
 - Header `X-Mailer: QuantumMail X-Mailer [v2.5]`, elemento da registrare come indicatore tecnico, ma non sufficiente da solo a provare l’abuso.
 
-## 4. Estrazione dei link
+## 4. Canale di conversione
 
-Per confrontare il campione con l’investigazione precedente è stato riutilizzato lo script `estrai_url.py`, che legge il file EML con il parser email di Python, raccoglie gli URL dalle parti testuali e li stampa già defanged.
+Nel contenuto esaminato non viene proposto un link di login, pagamento o verifica: l’azione richiesta alla vittima è telefonare al numero indicato nel corpo. L’unico riferimento URL visibile nel sorgente HTML è il namespace standard `hxxp://www[.]w3[.]org/1999/xhtml`, che non è un link d’azione per il destinatario.
 
-```text
-python3 estrai_url.py sample-7100.eml > url7100.txt
-      1 www[.]w3[.]org
-```
-
-L’unico URL estratto è il riferimento standard `hxxp://www[.]w3[.]org/1999/xhtml` presente nell’HTML. Non risultano link cliccabili verso pagine di login, pagamento o tracciamento. L’assenza di URL malevoli non rende il messaggio legittimo: il canale di conversione è il numero telefonico.
-
-```python
-import email, re, sys
-from email import policy
-with open(sys.argv[1], "rb") as f:
-    msg = email.message_from_binary_file(f, policy=policy.default)
-urls = set()
-for part in msg.walk():
-    if part.get_content_maintype() == "text": 
-        urls.update(re.findall(r"https?://[^\s\"'<>]+", part.get_content()))
-for u in sorted(urls):
-    print(u.replace("http", "hxxp").replace(".", "[.]"))
-```
+Questa è un’osservazione documentale sul contenuto del campione: il canale di conversione non è una pagina web, ma la conversazione telefonica. L’assenza di un link malevolo non rende il messaggio legittimo e sposta l’attenzione sull’account mittente e sul numero telefonico come IOC principali.
 
 ## 5. Reputazione
 
@@ -96,7 +78,7 @@ Questi esiti non riabilitano il messaggio. L’IP appartiene a infrastruttura cl
 - SPF, DKIM e DMARC passano perché autenticano Gmail, non PayPal.
 - Il messaggio usa una falsa fattura e la paura di un addebito per indurre una telefonata.
 - Oggetto, corpo, prodotto, date e canale di contatto presentano incoerenze tipiche di una truffa.
-- Non ci sono link malevoli da bloccare; gli indicatori principali sono account mittente, numero telefonico, riferimento fattura e IP di submission.
+- Il canale di conversione è telefonico; gli indicatori principali sono account mittente, numero telefonico, riferimento fattura e IP di submission.
 - Le reputazioni pulite sono deboli come prova contraria, perché riguardano infrastruttura cloud e dati non necessariamente contemporanei all’invio.
 
 ## 7. Conclusioni e azioni

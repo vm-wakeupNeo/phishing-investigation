@@ -1,6 +1,6 @@
 # Phishing Investigation — sample-7100
 
-Investigazione statica di un’email di callback phishing che impersona PayPal, con analisi di header, autenticazione, contenuto, link, reputazione e IOC.
+Investigazione statica di un’email di callback phishing che impersona PayPal, con analisi di header, autenticazione, contenuto, canale di conversione, reputazione e IOC.
 
 ## Panoramica
 
@@ -19,8 +19,6 @@ Il destinatario nel campione è già anonimizzato come `phishing@pot`. Il messag
 
 - [`Phishing Investigation — sample-7100.pdf`](Phishing%20Investigation%20%E2%80%94%20sample-7100.pdf): report completo.
 - [`phishing-investigation-sample-7100.md`](phishing-investigation-sample-7100.md): versione Markdown del report.
-- [`estrai_url.py`](estrai_url.py): script riutilizzato dalla prima investigazione per estrarre gli URL dalle parti testuali di un file EML e stamparli defanged.
-- [`url7100.txt`](url7100.txt): inventario degli URL in forma defanged.
 - [`phishing_investigation2`](phishing_investigation2): registrazione da terminale in versione sanitizzata/defanged.
 - [`screenshots/`](screenshots/): screenshot redatti delle verifiche di reputazione dell’IP di submission.
 - [`../samples/sample-7100.eml`](../samples/sample-7100.eml): copia defanged e con identificativi redatti del campione, pubblicata solo per analisi difensiva.
@@ -39,13 +37,17 @@ Il destinatario nel campione è già anonimizzato come `phishing@pot`. Il messag
 
 > Non aprire il campione in un client email reale, non cliccare i link, non rispondere, non chiamare il numero indicato e non eseguire allegati o contenuti attivi. Lavora in una VM isolata o in un ambiente di analisi dedicato.
 
-Per estrarre gli URL da una copia locale del campione originale ottenuto dalla fonte:
+Per riprodurre i controlli statici documentati nel transcript, su una copia locale del campione originale ottenuto dalla fonte:
 
 ```bash
-python3 estrai_url.py sample-7100.eml > url7100.txt
+sha256sum sample-7100.eml
+grep -a -i -E -A3 '^(received|reply-to):' sample-7100.eml
+grep -a -i -E -A3 '^(from|to|subject|date|reply-to|return-path|message-id|authentication-results|received):' sample-7100.eml
+grep -a -i -o -E '(dkim|dmarc|header\.d|header\.from)=[^; ]+' sample-7100.eml
+less sample-7100.eml
 ```
 
-Lo script stampa gli URL già defanged. La copia EML inclusa in questa repo è già defanged/redatta, quindi il suo hash non coincide con quello del campione originale.
+La copia EML inclusa in questa repo è già defanged/redatta, quindi il suo hash non coincide con quello del campione originale.
 
 ## Sanitizzazione
 
