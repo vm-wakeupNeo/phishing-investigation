@@ -22,6 +22,7 @@ Il destinatario nel campione è già anonimizzato come `phishing@pot`. Il messag
 - [`estrai_url.py`](estrai_url.py): script che estrae gli URL dalle parti testuali di un file EML e li stampa defanged.
 - [`url3611.txt`](url3611.txt): inventario degli URL in forma defanged e con token redatti.
 - [`phishing_investigation`](phishing_investigation) e [`phishing_continue`](phishing_continue): registrazioni da terminale in versione sanitizzata/defanged.
+- [`screenshots/`](screenshots/): screenshot redatti delle verifiche di reputazione.
 - [`../samples/sample-3611.eml`](../samples/sample-3611.eml): copia defanged e con token redatti del campione, pubblicata solo per analisi difensiva.
 
 ## IOC
@@ -48,7 +49,7 @@ Lo script stampa gli URL già defanged. La copia EML inclusa in questa repo è g
 
 ## Sanitizzazione
 
-Transcript ed EML pubblicati sono versioni sanitizzate/defanged: dati locali non pertinenti sono stati pseudonimizzati o rimossi, gli URL malevoli non sono cliccabili e i token lunghi di tracciamento, unsubscribe, firma e codice di sicurezza sono stati redatti. L’hash riportato nel report si riferisce al campione originale proveniente da `rf-peixoto/phishing_pot`.
+Transcript, EML e screenshot pubblicati sono versioni sanitizzate/defanged: dati locali non pertinenti sono stati pseudonimizzati o rimossi, gli URL malevoli non sono cliccabili e i token lunghi di tracciamento, unsubscribe, firma e codice di sicurezza sono stati redatti. L’hash riportato nel report si riferisce al campione originale proveniente da `rf-peixoto/phishing_pot`.
 
 ## Limiti
 
