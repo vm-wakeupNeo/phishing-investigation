@@ -19,7 +19,7 @@ Il messaggio minaccia la cancellazione di foto e file per spingere al rinnovo di
 
 - [`Phishing Investigation — sample-0004.pdf`](Phishing%20Investigation%20%E2%80%94%20sample-0004.pdf): report completo.
 - [`phishing-investigation-sample-0004.md`](phishing-investigation-sample-0004.md): versione Markdown del report.
-- [`estrai_url.py`](estrai_url.py): script che estrae gli URL dalle parti testuali di un file EML e li stampa defanged.
+- [`../sample-3611/estrai_url.py`](../sample-3611/estrai_url.py): script creato durante la prima investigazione e riusato anche qui; estrae gli URL dalle parti testuali di un file EML e li stampa defanged.
 - [`phishing_investigation4`](phishing_investigation4): registrazione da terminale in versione sanitizzata/defanged.
 - [`screenshots/`](screenshots/): screenshot ritagliati delle verifiche di reputazione dell’IP di invio.
 - [`../samples/sample-0004.eml`](../samples/sample-0004.eml): copia con dati personali e token redatti e URL defanged del campione, pubblicata solo per analisi difensiva.
@@ -44,7 +44,7 @@ Per riprodurre i controlli statici documentati nel transcript, su una copia loca
 sha256sum sample-0004.eml
 grep -a -i -o -E '(dkim|dmarc|spf|header\.d|header\.from|smtp\.mailfrom)=[^; ]+' sample-0004.eml
 grep -a -i -E -A3 '^(from|subject|date|reply-to|return-path|authentication-results):' sample-0004.eml
-python3 estrai_url.py sample-0004.eml | cut -d/ -f3 | sort | uniq -c
+python3 ../sample-3611/estrai_url.py sample-0004.eml | cut -d/ -f3 | sort | uniq -c
 less sample-0004.eml
 ```
 
