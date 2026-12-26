@@ -18,7 +18,7 @@ Mittente, Return-Path e IP di invio appartengono al dominio ufficiale `sscnapoli
 
 - [`Phishing Investigation — sample-0003.pdf`](Phishing%20Investigation%20%E2%80%94%20sample-0003.pdf): report completo.
 - [`phishing-investigation-sample-0003.md`](phishing-investigation-sample-0003.md): versione Markdown del report.
-- [`estrai_url.py`](estrai_url.py): script che estrae gli URL dalle parti testuali di un file EML e li stampa defanged.
+- [`../sample-3611/estrai_url.py`](../sample-3611/estrai_url.py): script creato durante la prima investigazione e riusato anche qui; estrae gli URL dalle parti testuali di un file EML e li stampa defanged.
 - [`phishing_investigation3`](phishing_investigation3): registrazione da terminale in versione sanitizzata/defanged.
 - [`../samples/sample-0003.eml`](../samples/sample-0003.eml): copia con dati personali e token redatti e URL defanged del campione, pubblicata solo per analisi difensiva.
 
@@ -32,7 +32,7 @@ Per riprodurre i controlli statici documentati nel transcript, su una copia loca
 sha256sum sample-0003.eml
 grep -a -i -E -A3 '^(from|subject|date|reply-to|return-path|authentication-results):' sample-0003.eml
 grep -a -i -o -E '(dkim|dmarc|spf|header\.d|header\.from|smtp\.mailfrom)=[^; ]+' sample-0003.eml
-python3 estrai_url.py sample-0003.eml | cut -d/ -f3 | sort | uniq -c
+python3 ../sample-3611/estrai_url.py sample-0003.eml | cut -d/ -f3 | sort | uniq -c
 ```
 
 La copia EML inclusa in questa repo è già redatta e defanged, quindi il suo hash non coincide con quello del campione originale.
