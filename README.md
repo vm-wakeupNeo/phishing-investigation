@@ -6,7 +6,7 @@ Raccolta di investigazioni statiche su email di phishing: analisi di header, aut
 
 - `samples/` raccoglie i campioni email analizzati, in copia defanged e con token redatti.
 - Ogni investigazione ha una cartella dedicata con il nome del campione, per esempio `sample-3611/`.
-- Nella cartella di ogni investigazione si trovano il report PDF, la versione Markdown, i transcript da terminale sanitizzati, gli screenshot di reputazione ed eventuali script o dati estratti quando sono stati effettivamente utilizzati.
+- Nella cartella di ogni investigazione si trovano il report PDF, la versione Markdown, i transcript da terminale sanitizzati e gli screenshot di reputazione. Lo script `estrai_url.py`, creato durante la prima investigazione (sample-3611) e riusato anche in seguito, è pubblicato una sola volta in `sample-3611/`.
 
 ```text
 .
@@ -35,13 +35,11 @@ Raccolta di investigazioni statiche su email di phishing: analisi di header, aut
 │   ├── README.md
 │   ├── Phishing Investigation — sample-0003.pdf
 │   ├── phishing-investigation-sample-0003.md
-│   ├── estrai_url.py
 │   └── phishing_investigation3
 └── sample-0004/
     ├── README.md
     ├── Phishing Investigation — sample-0004.pdf
     ├── phishing-investigation-sample-0004.md
-    ├── estrai_url.py
     ├── phishing_investigation4
     └── screenshots/
 ```
