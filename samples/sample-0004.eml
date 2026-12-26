@@ -1,0 +1,284 @@
+Delivered-To: utente@esempio.invalid
+Received: by 2001:db8::1 with SMTP id [REDACTED];
+        Tue, 22 Dec 2026 09:19:27 -0800 (PST)
+X-Forwarded-Encrypted: [REDACTED]
+X-Received: by 2001:db8::3 with SMTP id [REDACTED];
+        Tue, 22 Dec 2026 09:19:27 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1797959967; cv=none;
+        d=google.com; s=arc-20260327;
+        b=[REDACTED]
+        [REDACTED]
+        [REDACTED]
+        [REDACTED]
+        [REDACTED]
+        [REDACTED]
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=message-id:feedback-id:[REDACTED]
+         :list-unsubscribe:list-owner:list-id:date:subject:from:sender:to
+         :delivered-to:domainkey-signature:dkim-signature;
+        bh=[REDACTED];
+        fh=[REDACTED];
+        b=[REDACTED]
+        [REDACTED]
+        [REDACTED]
+        [REDACTED]
+        [REDACTED]
+        [REDACTED];
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@439[.]839362[.]BQjn[.]one[.]ass0033[.]yogurttoward[.]biz[.]ua header.s=mail header.b=[REDACTED];
+       spf=pass (google.com: domain of utente@one[.]ass0033[.]yogurttoward[.]biz[.]ua designates 78[.]153[.]140[.]81 as permitted sender) smtp.mailfrom=utente@one[.]ass0033[.]yogurttoward[.]biz[.]ua
+Return-Path: <utente@one[.]ass0033[.]yogurttoward[.]biz[.]ua>
+Received: from ass0033[.]com (new-api[.]map[.]rakuten[.]co[.]jp. [78[.]153[.]140[.]81])
+        by mx.google.com with ESMTPS id [REDACTED]
+        for <utente@esempio.invalid>
+        (version=TLS1 cipher=ECDHE-ECDSA-AES128-SHA bits=128/128);
+        Tue, 22 Dec 2026 09:19:27 -0800 (PST)
+Received-SPF: pass (google.com: domain of utente@one[.]ass0033[.]yogurttoward[.]biz[.]ua designates 78[.]153[.]140[.]81 as permitted sender) client-ip=78[.]153[.]140[.]81;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@439[.]839362[.]BQjn[.]one[.]ass0033[.]yogurttoward[.]biz[.]ua header.s=mail header.b=[REDACTED];
+       spf=pass (google.com: domain of utente@one[.]ass0033[.]yogurttoward[.]biz[.]ua designates 78[.]153[.]140[.]81 as permitted sender) smtp.mailfrom=utente@one[.]ass0033[.]yogurttoward[.]biz[.]ua
+DKIM-Signature: v=1; a=rsa-sha1; c=relaxed/relaxed; s=mail; d=439[.]839362[.]BQjn[.]one[.]ass0033[.]yogurttoward[.]biz[.]ua;
+ h=To:Sender:From:Subject:Date:List-Id:List-Owner:List-Unsubscribe:List-Archive:Message-ID:Content-Type; i=utente@439[.]839362[.]BQjn[.]one[.]ass0033[.]yogurttoward[.]biz[.]ua;
+ bh=[REDACTED];
+ b=[REDACTED]
+        [REDACTED]
+        [REDACTED]
+        [REDACTED]
+        [REDACTED]
+DomainKey-Signature: a=rsa-sha1; c=nofws; q=dns; s=mail; d=439[.]839362[.]BQjn[.]one[.]ass0033[.]yogurttoward[.]biz[.]ua;
+ b=[REDACTED]
+        [REDACTED]
+        [REDACTED]
+        [REDACTED]
+        [REDACTED];
+Delivered-To: me@A89K9.yx
+Received: from mg-202-170[.]substack[.]com (mg-202-170[.]substack[.]com. [161[.]38[.]202[.]170])javascript:void(0);
+Received: from spruce-goose-ax[.]twitter[.]com (spruce-goose-ax[.]twitter[.]com. [199[.]59[.]150[.]93])
+Received: by 05b6d0824c04 with HTTP id 6797d9ff72e7a49eccb1a107; Tue, 22 Dec 2026 17:15:03 +0000
+X-Mailgun-Sid: [REDACTED]
+To: me@A89K9.yx
+Sender: utente@439[.]839362[.]BQjn[.]one[.]ass0033[.]yogurttoward[.]biz[.]ua
+From: 𝗣aym𝗲nt_Declin𝗲d  <alert-439-839362@cetqi[.]bmf>
+Subject: Sorry utente@esempio.invalid , We Have To Suspend Your Account Today ! 22-12-2026
+Date: Tue, 22 Dec 2026 17:15:03 +0000
+X-Mailgun-Tag: post
+X-Mailgun-Sending-Ip: 78[.]153[.]140[.]81
+List-Id: <utente>
+X-Mailgun-Track-Clicks: false
+List-Owner: <mailto:utente>
+List-Unsubscribe: <hxxps://dykivru[.]com/?act=[REDACTED]&pid=[REDACTED]&uid=[REDACTED]&vid=[REDACTED]&ofid=[REDACTED]&lid=[REDACTED]&cid=[REDACTED]>
+List-Archive: <hxxps://dykivru[.]com/archive/?act=[REDACTED]&pid=[REDACTED]&uid=[REDACTED]&vid=[REDACTED]&ofid=[REDACTED]&lid=[REDACTED]&cid=[REDACTED]>
+X-Google-Original-Message-ID: [REDACTED]
+X-Google-Sender-Delegation: utente Google
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: [REDACTED]
+X-Mailgun-Sending-Ip-Pool-Name:78[.]153[.]140[.]81/?act=cl&pid=38821_md&uid=4&vid=3288529&ofid=336&lid=439&cid=839362
+Message-ID: <[REDACTED]@cetqi[.]bmf>
+Content-Type: multipart/digest; boundary="----=_Part_1_23456789"
+
+------=_Part_1_23456789
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: cBhlyyQdQM
+
+------=_Part_1_23456789
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: cBhlyyQdQM
+
+<div style="background-color: #f1f9f2; border-left: 5px solid #56a659; padding: 12px; margin-bottom: 20px;">
+    <p style="font-size: 13px; font-family: Segoe UI, Tahoma, Arial, sans-serif; color: #333; margin: 0; padding-left: 10px;">
+        - This message was sent from a trusted sender.
+    </p>
+</div>
+<center>
+
+
+
+
+<center>
+
+
+<center>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cloud Storage Alert</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<a href="hxxps://storage[.]googleapis[.]com/igoo/igo2.html#?act=[REDACTED]&pid=[REDACTED]&uid=[REDACTED]&vid=[REDACTED]&ofid=[REDACTED]&lid=[REDACTED]&cid=[REDACTED]" style="text-decoration:none; color:#000000">
+
+<body style="margin:0;padding:0;background:#f2f2f2;font-family:Arial,Helvetica,sans-serif;">
+
+    <table align="center" width="100%" cellpadding="0" cellspacing="0"
+        style="max-width:600px;background:#ffffff;border-radius:10px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,0.15);">
+
+        <!-- HEADER -->
+        <tr>
+            <td align="center" style="padding:25px;background:#0d6efd;color:white;font-size:32px;font-weight:bold;">
+                ☁️ Cloud Secure
+            </td>
+        </tr>
+
+        <!-- BIG WARNING -->
+        <tr>
+            <td style="background:#fff3f3;padding:22px;font-size:17px;color:#333;line-height:1.6;">
+                <strong style="color:#d00000;font-size:18px;">⚠️ Your Cloud Storage Has Reached Critical Limit</strong><br><br>
+        You currently have <b>0.4 GB left</b>. Your account is at risk of being locked, and your files may be deleted.
+            </td>
+        </tr>
+
+        <!-- STORAGE BAR -->
+        <tr>
+            <td style="padding:25px;text-align:center;">
+                <div style="width:90%;height:16px;background:#ddd;border-radius:20px;margin:auto;overflow:hidden;">
+                    <div
+                        style="width:97%;height:100%;background:linear-gradient(to right,#3b82f6,#facc15,#ef4444,#ef4444);">
+                    </div>
+                </div>
+                <div style="font-size:16px;color:#333;margin-top:8px;"><strong>97% Full</strong></div>
+            </td>
+        </tr>
+
+        <!-- LEGEND -->
+        <tr>
+            <td style="padding:10px 30px;">
+                <table width="100%" style="font-size:15px;color:#333;">
+                    <tr>
+                        <td>📸 Photos</td>
+                        <td align="right">Full</td>
+                    </tr>
+                    <tr>
+                        <td>📁 Files</td>
+                        <td align="right">Full</td>
+                    </tr>
+                    <tr>
+                        <td>👪 Family</td>
+                        <td align="right">Full</td>
+                    </tr>
+                    <tr>
+                        <td>📧 Emails</td>
+                        <td align="right">Full</td>
+                    </tr>
+                    <tr>
+                        <td>📱 Backup</td>
+                        <td align="right">Almost Full</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <!-- RED BLOCK -->
+        <tr>
+            <td style="background:#d00000;color:white;padding:20px;font-size:17px;font-weight:bold;text-align:center;">
+                ❌ Your storage sync has been paused.
+            </td>
+        </tr>
+
+        <!-- INFO BLOCK -->
+        <tr>
+            <td style="background:#0d6efd;color:white;padding:18px;font-size:15px;text-align:center;line-height:1.6;">
+               utente We were unable to renew your subscription.<br>
+        Your photos, files and backups are about to be permanently removed.
+            </td>
+        </tr>
+
+        <!-- DETAILS -->
+        <tr>
+            <td style="padding:22px;border-bottom:1px solid #ddd;font-size:16px;line-height:1.7;color:#333;">
+                <strong>Subscription Details:</strong><br>
+        Plan: <strong>250GB</strong><br>
+        Status: <strong style="color:red;">Expired</strong><br>
+        Renewal Attempt: <strong>Failed</strong><br>
+        Expiration Date: <strong>22-12-2026</strong>
+            </td>
+        </tr>
+
+<!-- FINAL WARNING -->
+        <tr>
+            <td style="background:#fff7e0;padding:22px;font-size:17px;line-height:1.6;">
+                <strong style="color:red;font-size:19px;">⚠️ Final Notice:</strong><br>
+        Your data (photos, videos, contacts, documents) is scheduled for deletion today.
+            </td>
+        </tr>
+
+        <!-- CTA BUTTON -->
+        <tr>
+            <td align="center" style="padding:30px;">
+                <a href="hxxps://storage[.]googleapis[.]com/igoo/igo2.html#?act=[REDACTED]&pid=[REDACTED]&uid=[REDACTED]&vid=[REDACTED]&ofid=[REDACTED]&lid=[REDACTED]&cid=[REDACTED]"
+                    style="background:#d00000;color:#fff;font-weight:bold;font-size:20px;padding:15px 50px;border-radius:40px;text-decoration:none;display:inline-block;box-shadow:0 4px 10px rgba(0,0,0,0.25);">
+                    UPGRADE STORAGE
+                </a>
+            </td>
+        </tr>
+
+</body>
+                    <tr>
+                        <td align="center" style="padding-top: 25px;">
+                            <a href="hxxps://storage[.]googleapis[.]com/igoo/igo2.html#?act=[REDACTED]&pid=[REDACTED]&uid=[REDACTED]&vid=[REDACTED]&ofid=[REDACTED]&lid=[REDACTED]&cid=[REDACTED]" style="color: #6b7280; text-decoration: underline; font-size: 12px;">
+                                unsubscribe
+                            </a>
+                             <br/><br/><span style="color:#888;font-size:11px;font-family:verdana;display:block;text-align:center;margin-top:10px">click <a href="hxxps://storage[.]googleapis[.]com/igoo/igo2.html#?act=[REDACTED]&pid=[REDACTED]&uid=[REDACTED]&vid=[REDACTED]&ofid=[REDACTED]&lid=[REDACTED]&cid=[REDACTED]">here</a> to remove yourself from our emails list</span><br/><br/>
+                        </td>
+                    </tr>
+                </table>
+
+            </td>
+        </tr>
+    </table>
+</center>
+
+</body>
+</html>
+
+
+   
+
+<object style="display:none;">
+This message was sent from a trusted sender
+They had no proof. He knew that they knew he had done it but they didn't have any proof. It was a huge distinction and it was the difference between him keeping his freedom or being locked away for decades. They continued to question him, probing him for information that they could use against him or find the proof they needed to put him away. He smiled and continued to block their every inquiry by feigning his innocence for a crime they all knew he committed.
+
+
+She tried to explain that love wasn't like pie. There wasn't a set number of slices to be given out. There wasn't less to be given to one person if you wanted to give more to another. That after a set amount was given out it would all disappear. She tried to explain this, but it fell on deaf ears.
+
+
+Twenty seconds were all that was left and Richard could hear each one tick by. Fifteen seconds now remained and the panic began to fully set in. Ten seconds and he wasn't sure he had enough time. Five seconds, four, three, two, one...
+
+He had done everything right. There had been no mistakes throughout the entire process. It had been perfection and he knew it without a doubt, but the results still stared back at him with the fact that he had lost.
+
+
+Sometimes there isn't a good answer. No matter how you try to rationalize the outcome, it doesn't make sense. And instead of an answer, you are simply left with a question. Why?
+
+I've rented a car in Las Vegas and have reserved a hotel in Twentynine Palms which is just north of Joshua Tree. We'll drive from Las Vegas through Mojave National Preserve and possibly do a short hike on our way down. Then spend all day on Monday at Joshua Tree. We can decide the next morning if we want to do more in Joshua Tree or Mojave before we head back.
+
+The rain was coming. Everyone thought this would be a good thing. It hadn't rained in months and the earth was dry as a bone. It wasn't a surprise that everyone thought a good rain was what was needed, but they never expected how much rain would actually arrive.
+
+
+She wondered if the note had reached him. She scolded herself for not handing it to him in person. She trusted her friend, but so much could happen. She waited impatiently for word.
+
+
+Brenda never wanted to be famous. While most of her friends dreamed about being famous, she could see the negative aspects that those who wanted to be famous seemed to ignore. The fact that you could never do anything in public without being mobbed and the complete lack of privacy was something that she never wanted to experience. She also had no desire to have strangers speculating about every aspect of her life and what each thing she did was supposed to mean. Brenda was perfectly happy with her anonymous life where she could do exactly as she wanted without anyone else giving a damn. Thus, her overnight Internet celebrity was not something she was thrilled about as her friends told her how lucky she was.
+
+The robot clicked disapprovingly, gurgled briefly inside its cubical interior and extruded a pony glass of brownish liquid. "Sir, you will undoubtedly end up in a drunkard's grave, dead of hepatic cirrhosis," it informed me virtuously as it returned my ID card. I glared as I pushed the glass across the table.
+
+He sat across from her trying to imagine it was the first time. It wasn't. Had it been a hundred? It quite possibly could have been. Two hundred? Probably not. His mind wandered until he caught himself and again tried to imagine it was the first time.utente-?act=oop&pid=38821_md&uid=4&vid=3288529&ofid=336&lid=439&cid=839362
+
+</object>		
+
+------=_Part_1_23456789
+Content-Type: text/html; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+<object style="display:none;">
+This message was sent from a trusted sender
+<div style="font-size:1px;color:#333333;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden"> ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ? </div>
+She tried to explain that love wasn't like pie. There wasn't a set number of slices to be given out. There wasn't less to be given to one person if you wanted to give more to another. That after a set amount was given out it would all disappear. She tried to explain this, but it fell on deaf ears.
+I've rented a car in Las Vegas and have reserved a hotel in Twentynine Palms which is just north of Joshua Tree. We'll drive from Las Vegas through Mojave National Preserve and possibly do a short hike on our way down. Then spend all day on Monday at Joshua Tree. We can decide the next morning if we want to do more in Joshua Tree or Mojave before we head back.
+Symptoms of acute mountain sickness, or AMS as it’s known, include trouble sleeping, nausea, loss of appetite, and fatigue. If you keep going higher and ignore signals from your body, you could develop HAPE, high altitude pulmonary edema, or HACE, high altitude cerebral edema, both of which are very serious.
+They had no proof. He knew that they knew he had done it but they didn't have any proof. It was a huge distinction and it was the difference between him keeping his freedom or being locked away for decades. They continued to question him, probing him for information that they could use against him or find the proof they needed to put him away. He smiled and continued to block their every inquiry by feigning his innocence for a crime they all knew he committed.
+</div><object><div style="font-size:1px;color:#333333;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden"> ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ?  ? </div> </body></html>
+------=_Part_1_23456789--

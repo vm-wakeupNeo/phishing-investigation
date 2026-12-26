@@ -1,0 +1,1000 @@
+Delivered-To: utente@esempio.invalid
+Received: by 2001:db8::1 with SMTP id [REDACTED];
+        Thu, 24 Dec 2026 15:34:42 -0800 (PST)
+X-Received: by 2001:db8::2 with SMTP id [REDACTED];
+        Thu, 24 Dec 2026 15:34:42 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1798155282; cv=none;
+        d=google.com; s=arc-20260327;
+        b=[REDACTED]
+        [REDACTED]
+        [REDACTED]
+        [REDACTED]
+        [REDACTED]
+        [REDACTED]
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=reply-to:message-id:mime-version:list-unsubscribe-post
+         :list-unsubscribe:list-id:from:feedback-id:[REDACTED]
+         :dkim-signature:dkim-signature;
+        bh=[REDACTED];
+        fh=[REDACTED];
+        b=[REDACTED]
+        [REDACTED]
+        [REDACTED]
+        [REDACTED]
+        [REDACTED]
+        [REDACTED];
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@sscnapoli.it header.s=brevo1 header.b=[REDACTED];
+       dkim=pass header.i=@sendib.com header.s=brevo1 header.b=[REDACTED];
+       spf=pass (google.com: domain of noreply@mkt.sscnapoli.it designates 213.32.138.56 as permitted sender) smtp.mailfrom=noreply@mkt.sscnapoli.it;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=sscnapoli.it
+Return-Path: <noreply@mkt.sscnapoli.it>
+Received: from mkt.sscnapoli.it (mkt.sscnapoli.it. [213.32.138.56])
+        by mx.google.com with ESMTPS id [REDACTED]
+        for <utente@esempio.invalid>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Thu, 24 Dec 2026 15:34:42 -0800 (PST)
+Received-SPF: pass (google.com: domain of noreply@mkt.sscnapoli.it designates 213.32.138.56 as permitted sender) client-ip=213.32.138.56;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@sscnapoli.it header.s=brevo1 header.b=[REDACTED];
+       dkim=pass header.i=@sendib.com header.s=brevo1 header.b=[REDACTED];
+       spf=pass (google.com: domain of noreply@mkt.sscnapoli.it designates 213.32.138.56 as permitted sender) smtp.mailfrom=noreply@mkt.sscnapoli.it;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=sscnapoli.it
+DKIM-Signature: a=rsa-sha256; bh=[REDACTED];
+ c=relaxed/relaxed; d=sscnapoli.it;
+ h=to:cc:from:reply-to:subject:date:mime-version:content-type:list-id:list-unsubscribe:x-csa-complaints:list-unsubscribe-post:message-id:sender:x-sib-id:[REDACTED]
+ q=dns/txt; s=brevo1; t=1798153631; v=1;
+ b=[REDACTED]
+        [REDACTED]
+        [REDACTED]
+        [REDACTED]
+        [REDACTED]
+DKIM-Signature: a=rsa-sha256; bh=[REDACTED];
+ c=relaxed/relaxed; d=sendib.com;
+ h=to:cc:from:reply-to:subject:date:mime-version:content-type:list-id:list-unsubscribe:x-csa-complaints:list-unsubscribe-post:message-id:sender:x-sib-id:[REDACTED]
+ q=dns/txt; s=brevo1; t=1798153631; v=1;
+ b=[REDACTED]
+        [REDACTED]
+        [REDACTED]
+        [REDACTED]
+        [REDACTED]
+To: <utente@esempio.invalid>
+Subject: =?utf-8?q?=F0=9F=8E=84_Buon_Natale,_tifosi_Azzurri!?=
+Content-Type: multipart/alternative; boundary="-------?=_71448-7296546595906"
+Date: Thu, 24 Dec 2026 23:07:11 +0000
+Feedback-ID: [REDACTED]
+From: SSC Napoli <noreply@sscnapoli.it>
+List-Id: [REDACTED] <[REDACTED].list-id.mkt.sscnapoli.it>
+List-Unsubscribe: <mailto:unsubscribe@mkt.sscnapoli.it?subject=unsub-[REDACTED]&body=[REDACTED]>,<hxxps://r.mkt.sscnapoli.it/mk/un/li/sh/[REDACTED]/ov9EyXe1ZJQh>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+MIME-Version: 1.0
+Message-Id: <[REDACTED]@mkt.sscnapoli.it>
+Reply-To: <sscnapoli@silencio.dev>
+X-Csa-Complaints: csa-complaints@eco.de
+X-Mailer: Sendinblue
+X-Mailin-Campaign: 260
+X-Mailin-Client: [REDACTED]
+X-sib-id: [REDACTED]
+
+---------?=_71448-7296546595906
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=UTF-8
+
+Se non visualizzi correttamente la mail, *clicca qui* ( hxxps://r.mkt.sscna=
+poli.[REDACTED] )
+
+( hxxps://store.sscnapoli.it/ )
+
+=C2=AD
+
+=C2=AD
+
+( hxxps://store.sscnapoli.it )
+
+*Da Napoli, con tutto il nostro affetto.*
+-----------------------------------------
+
+Ci sono legami che si rinnovano ogni volta che si scende in campo, in ogni =
+emozione condivisa, in ogni momento vissuto insieme.
+
+In questo Natale vogliamo fermarci un momento per dirti grazie di essere pa=
+rte di questo percorso e per augurarti di trascorrere una giornata speciale=
+, circondato dalle persone che ami.
+
+*Buon Natale da tutto il team SSC Napoli!*
+
+E per rendere ancora pi=C3=B9 speciale questa festa, abbiamo pensato a un p=
+iccolo regalo per te: il *15% di sconto* sullo shop ufficiale SSC Napoli.
+
+Ma attenzione: hai *solo 24 ore* per approfittarne. Il conto alla rovescia =
+=C3=A8 gi=C3=A0 iniziato!
+
+*Usa il codice*
+
+*MERRYCHRISTMAS26*
+
+Approfittane subito! ( hxxps://store.sscnapoli.it )
+
+Sconto a carrello del 15% ad esclusione di: Maglia Gara Home Authentic 2026=
+/2027 - Maglia Gara Home Euro Authentic Manica Lunga Limited Edition 2026/2=
+027 - Collezione Emporio Armani & SSC Napoli - Calendario 2027
+
+*Un Natale di emozioni, da vivere con il Napoli nel cuore.*
+
+( hxxps://store.sscnapoli.it/collections/regali-uomo )
+
+( hxxps://store.sscnapoli.it/collections/regali-donna )
+
+( hxxps://store.sscnapoli.it/collections/regali-bambini )
+
+( hxxps://store.sscnapoli.it/collections/regali-infant )
+
+( hxxps://store.sscnapoli.it/collections/[REDACTED] )
+
+( hxxps://store.sscnapoli.it/collections/regali-premium )
+
+=C2=AD
+
+=C2=AD
+
+=C2=AD
+
+*Spedizione con corriere*
+
+*espresso in tutto il mondo*
+
+=C2=AD
+
+=C2=AD
+
+*Reso entro 14 giorni*
+
+*dall'acquisto*
+
+=C2=AD
+
+=C2=AD
+
+*Metodi di pagamento sicuri e*
+
+*veloci*
+
+=C2=AD
+
+=C2=AD
+
+=C2=AD
+
+=C2=AD
+
+=C2=AD
+
+=C2=AD
+
+=C2=AD
+
+=C2=AD
+
+Ricevi questa mail perch=C3=A9 ti sei registrato tramite il sito www.sscnap=
+oli.it ( //www.sscnapoli.it ) o l'app ufficiale di
+
+SSC Napoli. Se non desideri pi=C3=B9 ricevere nostre comunicazioni, clicca =
+qui ( hxxps://r.mkt.sscnapoli.it/mk/un/v2/sh/[REDACTED]=
+WX/ov9EyXe1ZJQh )
+
+=C2=A9 2025 S.S.C. NAPOLI S.p.A., Via del Maio di Porto, 9 80133 Napoli Ita=
+lia
+
+P. IVA 04855461218
+
+
+---------?=_71448-7296546595906
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=UTF-8
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "hxxp://www.w3.org=
+/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns=3D"hxxp://www.w3.org/1999/xht=
+ml" xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-micros=
+oft-com:office:office"><head><meta http-equiv=3D"Content-Type" content=3D"t=
+ext/html; charset=3Dutf-8"/><meta http-equiv=3D"X-UA-Compatible" content=3D=
+"IE=3Dedge"/><meta name=3D"format-detection" content=3D"telephone=3Dno"/><m=
+eta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.0"=
+/><title>=F0=9F=8E=84 Buon Natale, tifosi Azzurri!</title><style type=3D"te=
+xt/css" emogrify=3D"no">#outlook a { padding:0; } .ExternalClass { width:10=
+0%; } .ExternalClass, .ExternalClass p, .ExternalClass span, .ExternalClass=
+ font, .ExternalClass td, .ExternalClass div { line-height: 100%; } table t=
+d { border-collapse: collapse; mso-line-height-rule: exactly; } .editable.i=
+mage { font-size: 0 !important; line-height: 0 !important; } .nl2go_prehead=
+er { display: none !important; mso-hide:all !important; mso-line-height-rul=
+e: exactly; visibility: hidden !important; line-height: 0px !important; fon=
+t-size: 0px !important; } body { width:100% !important; -webkit-text-size-a=
+djust:100%; -ms-text-size-adjust:100%; margin:0; padding:0; } img { outline=
+:none; text-decoration:none; -ms-interpolation-mode: bicubic; } a img { bor=
+der:none; } table { border-collapse:collapse; mso-table-lspace:0pt; mso-tab=
+le-rspace:0pt; } th { font-weight: normal; text-align: left; } *[class=3D"g=
+mail-fix"] { display: none !important; }</style><style type=3D"text/css" em=
+ogrify=3D"no"> @media (max-width: 600px) { .gmx-killpill { content: ' \03D1=
+';} } </style><style type=3D"text/css" emogrify=3D"no">@media (max-width: 6=
+00px) { .gmx-killpill { content: ' \03D1';} .r0-o { border-style: solid !im=
+portant; margin: 0 auto 0 auto !important; width: 100% !important } .r1-i {=
+ background-color: #dbdada !important } .r2-c { box-sizing: border-box !imp=
+ortant; text-align: center !important; valign: top !important; width: 100% =
+!important } .r3-i { background-color: #dbdada !important; padding-bottom: =
+20px !important; padding-left: 15px !important; padding-right: 15px !import=
+ant; padding-top: 20px !important } .r4-c { box-sizing: border-box !importa=
+nt; display: block !important; valign: top !important; width: 100% !importa=
+nt } .r5-o { border-style: solid !important; width: 100% !important } .r6-i=
+ { padding-left: 0px !important; padding-right: 0px !important } .r7-c { bo=
+x-sizing: border-box !important; text-align: left !important; valign: top !=
+important; width: 100% !important } .r8-o { border-style: solid !important;=
+ margin: 0 auto 0 0 !important; width: 100% !important } .r9-i { padding-bo=
+ttom: 15px !important; padding-top: 15px !important; text-align: center !im=
+portant } .r10-i { background-color: #ffffff !important; padding-bottom: 20=
+px !important; padding-left: 15px !important; padding-right: 15px !importan=
+t; padding-top: 20px !important } .r11-i { padding-bottom: 0px !important; =
+padding-left: 0px !important; padding-right: 0px !important; padding-top: 0=
+px !important } .r12-o { border-style: solid !important; margin: 0 auto 0 a=
+uto !important; width: 30% !important } .r13-i { background-color: #dbdada =
+!important; padding-left: 0px !important; padding-right: 0px !important } .=
+r14-c { border: 0 !important; box-sizing: border-box !important; height: au=
+to !important; text-align: center !important; visibility: visible !importan=
+t; width: 100% !important } .r15-o { border: 0 !important; border-style: so=
+lid !important; display: table !important; height: auto !important; margin:=
+ 0 auto 0 auto !important; visibility: visible !important; width: 100% !imp=
+ortant } .r16-i { background-color: #ffffff !important; padding-bottom: 20p=
+x !important; padding-top: 20px !important; width: 100% !important } .r17-c=
+ { display: none !important } .r18-i { background-color: #ffffff !important=
+; padding-bottom: 0px !important; padding-left: 15px !important; padding-ri=
+ght: 15px !important; padding-top: 0px !important } .r19-i { padding-bottom=
+: 0px !important; padding-top: 0px !important } .r20-i { background-color: =
+#ffffff !important; padding-bottom: 0px !important; padding-left: 15px !imp=
+ortant; padding-right: 15px !important; padding-top: 20px !important } .r21=
+-i { background-color: #ffffff !important; padding-left: 0px !important; pa=
+dding-right: 0px !important } .r22-c { box-sizing: border-box !important; p=
+adding-bottom: 5px !important; padding-left: 0px !important; padding-right:=
+ 0px !important; padding-top: 5px !important; text-align: left !important; =
+valign: top !important; width: 100% !important } .r23-c { box-sizing: borde=
+r-box !important; padding-bottom: 10px !important; padding-left: 0px !impor=
+tant; padding-right: 0px !important; padding-top: 10px !important; text-ali=
+gn: left !important; valign: top !important; width: 100% !important } .r24-=
+i { background-color: #ffffff !important; padding-bottom: 15px !important; =
+padding-left: 15px !important; padding-right: 15px !important; padding-top:=
+ 15px !important } .r25-c { box-sizing: border-box !important; padding-bott=
+om: 15px !important; padding-top: 15px !important; width: 100% !important }=
+ .r26-i { background-color: #00a7e1 !important; padding-bottom: 0px !import=
+ant; padding-left: 15px !important; padding-right: 15px !important; padding=
+-top: 0px !important } .r27-i { padding-bottom: 15px !important; padding-le=
+ft: 0px !important; padding-right: 0px !important; padding-top: 15px !impor=
+tant } .r28-c { background-color: #00a7e1 !important; box-sizing: border-bo=
+x !important; padding-bottom: 0px !important; padding-left: 0px !important;=
+ padding-right: 0px !important; padding-top: 10px !important; text-align: l=
+eft !important; valign: top !important; width: 100% !important } .r29-c { b=
+ox-sizing: border-box !important; padding: 0 !important; text-align: center=
+ !important; valign: top !important; width: 100% !important } .r30-o { bord=
+er-style: solid !important; margin: 0 auto 0 auto !important; margin-bottom=
+: 15px !important; margin-top: 15px !important; width: 100% !important } .r=
+31-i { padding: 0 !important; text-align: center !important } .r32-r { back=
+ground-color: #13294b !important; border-radius: 4px !important; border-wid=
+th: 0px !important; box-sizing: border-box; height: initial !important; pad=
+ding: 0 !important; padding-bottom: 12px !important; padding-top: 12px !imp=
+ortant; text-align: center !important; width: 100% !important } .r33-c { ba=
+ckground-color: #00a7e1 !important; box-sizing: border-box !important; padd=
+ing-bottom: 10px !important; padding-left: 0px !important; padding-right: 0=
+px !important; padding-top: 10px !important; text-align: left !important; v=
+align: top !important; width: 100% !important } .r34-i { background-color: =
+#ffffff !important; padding-bottom: 10px !important; padding-left: 15px !im=
+portant; padding-right: 15px !important; padding-top: 20px !important } .r3=
+5-c { box-sizing: border-box !important; padding-bottom: 15px !important; p=
+adding-top: 15px !important; text-align: center !important; valign: top !im=
+portant; width: 100% !important } .r36-o { border: 0 !important; border-sty=
+le: solid !important; display: table !important; height: auto !important; m=
+argin: 0 auto 0 auto !important; margin-top: 0px !important; visibility: vi=
+sible !important; width: 100% !important } .r37-o { background-size: cover =
+!important; border-style: solid !important; margin: 0 auto 0 auto !importan=
+t; width: 100% !important } .r38-o { border-style: solid !important; margin=
+: 0 auto 0 0 !important; margin-bottom: 15px !important; margin-top: 15px !=
+important; width: 100% !important } .r39-i { padding-top: 0px !important; t=
+ext-align: center !important } .r40-i { background-color: #f7cbcf !importan=
+t; padding-bottom: 10px !important; padding-left: 15px !important; padding-=
+right: 15px !important; padding-top: 10px !important } .r41-o { border-styl=
+e: solid !important; margin: 0 auto 0 auto !important; margin-top: 15px !im=
+portant; width: 100% !important } .r42-i { background-color: #ffffff !impor=
+tant; padding-bottom: 8px !important; padding-left: 15px !important; paddin=
+g-right: 15px !important; padding-top: 8px !important } .r43-c { box-sizing=
+: border-box !important; text-align: left !important; width: 100% !importan=
+t } .r44-i { font-size: 0px !important; padding-bottom: 0px !important; pad=
+ding-left: 0px !important; padding-right: 0px !important; padding-top: 0px =
+!important } .r45-c { box-sizing: border-box !important; width: 32px !impor=
+tant } .r46-o { border-style: solid !important; margin-right: 8px !importan=
+t; width: 32px !important } .r47-i { padding-bottom: 5px !important; paddin=
+g-top: 5px !important } .r48-o { border-style: solid !important; margin-rig=
+ht: 0px !important; width: 32px !important } .r49-c { box-sizing: border-bo=
+x !important; text-align: right !important; width: 100% !important } .r50-o=
+ { border-style: solid !important; margin: 0 0 0 auto !important; width: 10=
+0% !important } .r51-o { border-style: solid !important; margin: 0 auto 0 0=
+ !important; margin-top: 0px !important; width: 100% !important } body { -w=
+ebkit-text-size-adjust: none } .nl2go-responsive-hide { display: none } .nl=
+2go-body-table { min-width: unset !important } .mobshow { height: auto !imp=
+ortant; overflow: visible !important; max-height: unset !important; visibil=
+ity: visible !important } .resp-table { display: inline-table !important } =
+.magic-resp { display: table-cell !important } }</style><!--[if !mso]><!-->=
+<style type=3D"text/css" emogrify=3D"no">@import url("hxxps://fonts.googlea=
+pis.com/css2?family=3DWork%20Sans&display=3Dswap");</style><!--<![endif]-->=
+<style type=3D"text/css">.nl2go-default-textstyle { color: #3b3f44; font-fa=
+mily: arial,helvetica,sans-serif; font-size: 12.5px; line-height: 1; word-b=
+reak: break-word } .default-button { color: #ffffff; font-family: arial,hel=
+vetica,sans-serif; font-size: 19px; font-style: normal; font-weight: normal=
+; line-height: 1.15; text-decoration: none; word-break: break-word } a, a:l=
+ink { color: #0092ff; text-decoration: underline } .default-heading1 { colo=
+r: #1f2d3d; font-family: arial,helvetica,sans-serif; font-size: 36px; font-=
+weight: 400; word-break: break-word } .default-heading2 { color: #1F2D3D; f=
+ont-family: arial,helvetica,sans-serif; font-size: 32px; font-weight: 400; =
+word-break: break-word } .default-heading3 { color: #00a7e1; font-family: a=
+rial,helvetica,sans-serif; font-size: 30px; font-weight: 400; word-break: b=
+reak-word } .default-heading4 { color: #1F2D3D; font-family: arial,helvetic=
+a,sans-serif; font-size: 18px; font-weight: 400; word-break: break-word } p=
+, h1, h2, h3, h4, ol, ul, li { margin: 0; } a[x-apple-data-detectors] { col=
+or: inherit !important; text-decoration: inherit !important; font-size: inh=
+erit !important; font-family: inherit !important; font-weight: inherit !imp=
+ortant; line-height: inherit !important; } .no-show-for-you { border: none;=
+ display: none; float: none; font-size: 0; height: 0; line-height: 0; max-h=
+eight: 0; mso-hide: all; overflow: hidden; table-layout: fixed; visibility:=
+ hidden; width: 0; }</style><style type=3D"text/css">a:link { color: #0092f=
+f; text-decoration: underline }</style><!--[if mso]><xml> <o:OfficeDocument=
+Settings> <o:AllowPNG/> <o:PixelsPerInch>96</o:PixelsPerInch> </o:OfficeDoc=
+umentSettings> </xml><![endif]--></head><body bgcolor=3D"#dbdada" link=3D"#=
+0092ff" style=3D"background-color: #dbdada" text=3D"#3b3f44" yahoo=3D"fix">=
+ <table cellpadding=3D"0" border=3D"0" cellspacing=3D"0" style=3D"mso-hide:=
+all; display:none;">
+<tr><td>-15% solo per 24 ore&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &n=
+bsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &=
+nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; =
+&nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj;=
+ &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj=
+; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwn=
+j; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zw=
+nj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&z=
+wnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&=
+zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;=
+&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy=
+;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &sh=
+y;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &s=
+hy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &=
+shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; =
+&shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp;=
+ &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp=
+; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbs=
+p; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nb=
+sp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &n=
+bsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &=
+nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; =
+&nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj;=
+ &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj=
+; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwn=
+j; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zw=
+nj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&z=
+wnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&=
+zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;=
+&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy=
+;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &sh=
+y;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &s=
+hy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &=
+shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; =
+&shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp;=
+ &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp=
+; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbs=
+p; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nb=
+sp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &n=
+bsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &=
+nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; =
+&nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj;=
+ &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj=
+; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwn=
+j; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zw=
+nj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&z=
+wnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&=
+zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;=
+&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy=
+;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &sh=
+y;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &shy;&zwnj; &nbsp; &s=
+hy;</td></tr></table> <!--[if mso]> <img width=3D"1" height=3D"1" src=3D"ht=
+tps://r.mkt.sscnapoli.[REDACTED]=
+1tQ8" /> <![endif]-->
+	<!--[if !mso]> <!----> <img style=3D"display:none" src=3D"hxxps://r.mkt.ss=
+cnapoli.[REDACTED]" /> <!-- =
+<![endif]--> <table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=
+=3D"presentation" class=3D"nl2go-body-table" width=3D"100%" style=3D"backgr=
+ound-color: #dbdada; width: 100%"><tbody><tr><td><table cellspacing=3D"0" c=
+ellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"600" align=3D"=
+center" class=3D"r0-o" style=3D"table-layout: fixed; width: 600px"><tbody><=
+tr><td valign=3D"top" class=3D"r1-i" style=3D"background-color: #dbdada"><t=
+able cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"=
+ width=3D"100%" align=3D"center" class=3D"r0-o" style=3D"table-layout: fixe=
+d; width: 100%"><tbody><tr><td class=3D"r3-i" style=3D"background-color: #d=
+bdada; padding-top: 20px; padding-bottom: 20px"><table width=3D"100%" cells=
+pacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><tbody><t=
+r><th width=3D"100%" style=3D"font-weight: normal" valign=3D"top" class=3D"=
+r4-c"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"prese=
+ntation" width=3D"100%" class=3D"r5-o" style=3D"table-layout: fixed; width:=
+ 100%"><tbody><tr><td valign=3D"top" class=3D"r6-i" style=3D"padding-right:=
+ 15px; padding-left: 15px"><table width=3D"100%" cellspacing=3D"0" cellpadd=
+ing=3D"0" border=3D"0" role=3D"presentation"><tbody><tr><td class=3D"r7-c" =
+align=3D"left"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=
+=3D"presentation" width=3D"100%" class=3D"r8-o" style=3D"table-layout: fixe=
+d; width: 100%"><tbody><tr><td style=3D"color:#3b3f44;font-family:arial,hel=
+vetica,sans-serif;font-size:12.5px;line-height:1;word-break:break-word;text=
+-align:center;padding-top:15px;padding-bottom:15px" align=3D"center" valign=
+=3D"top" class=3D"r9-i nl2go-default-textstyle"><div><p style=3D"margin:0">=
+Se non visualizzi correttamente la mail, <a href=3D"hxxps://r.mkt.sscnapoli=
+.[REDACTED]" type=3D"webvers=
+ionLink" target=3D"_blank" rel=3D"noopener noreferrer" style=3D"color:#0092=
+ff;text-decoration:underline"><strong>clicca qui</strong></a></p></div></td=
+></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table><=
+/th></tr></tbody></table></td></tr></tbody></table><table cellspacing=3D"0"=
+ cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" align=
+=3D"center" class=3D"r0-o" style=3D"table-layout: fixed; width: 100%"><tbod=
+y><tr><td class=3D"r10-i" style=3D"background-color: #ffffff; padding-top: =
+20px; padding-bottom: 20px"><table width=3D"100%" cellspacing=3D"0" cellpad=
+ding=3D"0" border=3D"0" role=3D"presentation"><tbody><tr><th width=3D"100%"=
+ style=3D"font-weight: normal" valign=3D"top" class=3D"r4-c"><table cellspa=
+cing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"10=
+0%" class=3D"r5-o" style=3D"table-layout: fixed; width: 100%"><tbody><tr><t=
+d valign=3D"top" class=3D"r11-i" style=3D"padding-right: 15px; padding-left=
+: 15px"><table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D=
+"0" role=3D"presentation"><tbody><tr><td class=3D"r2-c" align=3D"center"><t=
+able cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"=
+ width=3D"220" class=3D"r12-o" style=3D"table-layout: fixed; width: 220px">=
+<tbody><tr><td style=3D"font-size: 0px; line-height: 0px"><a href=3D"https:=
+//r.mkt.sscnapoli.[REDACTED]=
+Ir" target=3D"_blank" style=3D"color:#0092ff;text-decoration:underline" sib=
+_link_id=3D"0" templating=3D"n"><img src=3D"hxxps://img.mkt.sscnapoli.it/im=
+/sh/6Up9NlPfqnL4.png?u=3D92pJLo34vnrQtTPjNVrKPATKdLPLnlM2GNl" width=3D"220"=
+ border=3D"0" style=3D"display: block; width: 100%;" sib_img_id=3D"0"/></a>=
+</td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></tab=
+le></th></tr></tbody></table></td></tr></tbody></table><table cellspacing=
+=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" =
+align=3D"center" class=3D"r0-o" style=3D"table-layout: fixed; background-co=
+lor: #d0d0d0; width: 100%"><tbody><tr><th width=3D"100%" style=3D"backgroun=
+d-color: #dbdada; font-weight: normal" valign=3D"top" class=3D"r4-c"><table=
+ cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" wid=
+th=3D"100%" class=3D"r5-o" style=3D"table-layout: fixed; width: 100%"><tbod=
+y><tr><td valign=3D"top" class=3D"r13-i" style=3D"background-color: #dbdada=
+"><table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" ro=
+le=3D"presentation"><tbody><!--[if !mso]><!-- --><tr><td class=3D"r14-c" al=
+ign=3D"center"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=
+=3D"presentation" width=3D"600" class=3D"r15-o mobshow" style=3D"table-layo=
+ut: fixed; border: none; display: none; float: none; font-size: 0; height: =
+0; line-height: 0; max-height: 0; mso-hide: all; overflow: hidden; visibili=
+ty: hidden; width: 0"><tbody><tr><td class=3D"r16-i" style=3D"background-co=
+lor: #ffffff; padding-top: 20px; padding-bottom: 20px; height: 2px"><table =
+width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"pre=
+sentation"><tbody><tr><td><table width=3D"100%" height=3D"2" cellspacing=3D=
+"0" cellpadding=3D"0" border=3D"0" class=3D"r16-i" role=3D"presentation" st=
+yle=3D"border-top-style: solid; border-top-color: #00a7e1; border-top-width=
+: 2px; background-clip: border-box; font-size: 2px; line-height: 2px"><tbod=
+y><tr><td height=3D"0" style=3D"font-size: 0px; line-height: 0px;">=C2=AD</=
+td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table=
+></td></tr><!--<![endif]--><tr><td class=3D"r17-c" align=3D"center" style=
+=3D"padding-top: 20px; padding-bottom: 20px"><table width=3D"100%" height=
+=3D"2" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentatio=
+n" style=3D"border-top-style: solid; border-top-color: #00a7e1; border-top-=
+width: 2px; background-clip: border-box; font-size: 2px; line-height: 2px">=
+<tbody><tr><td height=3D"0" style=3D"font-size: 0px; line-height: 0px;">=C2=
+=AD</td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></=
+table></th></tr></tbody></table><table cellspacing=3D"0" cellpadding=3D"0" =
+border=3D"0" role=3D"presentation" width=3D"100%" align=3D"center" class=3D=
+"r0-o" style=3D"table-layout: fixed; width: 100%"><tbody><tr><td class=3D"r=
+18-i" style=3D"background-color: #ffffff"><table width=3D"100%" cellspacing=
+=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><tbody><tr><th =
+width=3D"100%" style=3D"font-weight: normal" valign=3D"top" class=3D"r4-c">=
+<table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentatio=
+n" width=3D"600" align=3D"center" class=3D"r0-o" style=3D"table-layout: fix=
+ed; width: 600px"><tbody><tr><td style=3D"font-size: 0px; line-height: 0px"=
+ class=3D"r19-i"><a href=3D"hxxps://r.mkt.sscnapoli.it/mk/cl/f/sh/WCPzyXJTZ=
+72ihte0RFKETyW2l0eReIGP/Zk4kr_m1PsCb" target=3D"_blank" style=3D"color:#009=
+2ff;text-decoration:underline" sib_link_id=3D"1" templating=3D"n"><img src=
+=3D"hxxps://img.mkt.sscnapoli.it/im/sh/7cFFKDriaVb-.jpg?u=[REDACTED]
+BvbFb6SjQFPmrEh1qHqKn" width=3D"600" border=3D"0" style=3D"display: block; =
+width: 100%;" sib_img_id=3D"19"/></a></td></tr></tbody></table></th></tr></=
+tbody></table></td></tr></tbody></table><table cellspacing=3D"0" cellpaddin=
+g=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" align=3D"center" =
+class=3D"r0-o" style=3D"table-layout: fixed; width: 100%"><tbody><tr><td cl=
+ass=3D"r20-i" style=3D"background-color: #ffffff; padding-top: 20px; paddin=
+g-right: 10px; padding-left: 10px"><table width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0" border=3D"0" role=3D"presentation"><tbody><tr><th width=
+=3D"100%" style=3D"background-color: #ffffff; font-weight: normal" valign=
+=3D"top" class=3D"r4-c"><table cellspacing=3D"0" cellpadding=3D"0" border=
+=3D"0" role=3D"presentation" width=3D"100%" class=3D"r5-o" style=3D"table-l=
+ayout: fixed; width: 100%"><tbody><tr><td valign=3D"top" class=3D"r21-i" st=
+yle=3D"background-color: #ffffff"><table width=3D"100%" cellspacing=3D"0" c=
+ellpadding=3D"0" border=3D"0" role=3D"presentation"><tbody><tr><td class=3D=
+"r22-c nl2go-default-textstyle" align=3D"left" style=3D"color:#3b3f44;font-=
+family:arial,helvetica,sans-serif;font-size:12.5px;word-break:break-word;te=
+xt-align:left;line-height:1;padding-top:5px;padding-bottom:5px;valign:top">=
+<div><h3 class=3D"default-heading3" style=3D"margin:0;color:#00a7e1;font-fa=
+mily:arial,helvetica,sans-serif;font-size:30px;font-weight:400;word-break:b=
+reak-word"><span style=3D"font-family:Arial,Helvetica,sans-serif"><strong>D=
+a Napoli, con tutto il nostro affetto.</strong></span></h3></div></td></tr>=
+<tr><td class=3D"r23-c nl2go-default-textstyle" align=3D"left" style=3D"col=
+or:#3b3f44;font-family:arial,helvetica,sans-serif;font-size:12.5px;word-bre=
+ak:break-word;text-align:left;line-height:1.4;padding-top:10px;padding-bott=
+om:10px;valign:top"><div><p class=3D"default" id=3D"isPasted" style=3D"marg=
+in:0">Ci sono legami che si rinnovano ogni volta che si scende in campo, in=
+ ogni emozione condivisa, in ogni momento vissuto insieme.</p><p class=3D"d=
+efault" style=3D"margin:0"><br></p><p class=3D"default" id=3D"isPasted" sty=
+le=3D"margin:0">In questo Natale vogliamo fermarci un momento per dirti gra=
+zie di essere parte di questo percorso e per augurarti di trascorrere una g=
+iornata speciale, circondato dalle persone che ami.</p><p class=3D"default"=
+ style=3D"margin:0"><br></p><p class=3D"default" id=3D"isPasted" style=3D"m=
+argin:0"><strong><span style=3D"color: rgb(0, 167, 225); font-size: 16px;">=
+Buon Natale da tutto il team SSC Napoli!</span></strong></p><p class=3D"def=
+ault" style=3D"margin:0"><br></p><p class=3D"default" id=3D"isPasted" style=
+=3D"margin:0">E per rendere ancora pi=C3=B9 speciale questa festa, abbiamo =
+pensato a un piccolo regalo per te: il <strong><span style=3D"color: rgb(0,=
+ 167, 225);">15% di sconto</span></strong> sullo shop ufficiale SSC Napoli.=
+</p><p class=3D"default" style=3D"margin:0"><br></p><p class=3D"default" id=
+=3D"isPasted" style=3D"margin:0">Ma attenzione: hai <strong><span style=3D"=
+color: rgb(0, 167, 225);">solo 24 ore</span></strong> per approfittarne. Il=
+ conto alla rovescia =C3=A8 gi=C3=A0 iniziato!</p></div></td></tr></tbody><=
+/table></td></tr></tbody></table></th></tr></tbody></table></td></tr></tbod=
+y></table><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"p=
+resentation" width=3D"100%" align=3D"center" class=3D"r0-o" style=3D"table-=
+layout: fixed; width: 100%"><tbody><tr><td class=3D"r24-i" style=3D"backgro=
+und-color: #ffffff; padding-top: 15px; padding-bottom: 15px"><table width=
+=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presenta=
+tion"><tbody><tr><th width=3D"100%" style=3D"font-weight: normal" valign=3D=
+"top" class=3D"r4-c"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0=
+" role=3D"presentation" width=3D"100%" class=3D"r5-o" style=3D"table-layout=
+: fixed; width: 100%"><tbody><tr><td valign=3D"top" class=3D"r6-i" style=3D=
+"padding-right: 15px; padding-left: 15px"><table width=3D"100%" cellspacing=
+=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><tbody><tr><td =
+class=3D"r25-c nl2go-default-textstyle" style=3D"color:#3b3f44;font-family:=
+arial,helvetica,sans-serif;font-size:12.5px;line-height:1;word-break:break-=
+word;padding-top:15px;padding-bottom:15px"><table align=3D"center"><tbody><=
+tr><td><img src=3D"hxxps://img.mkt.sscnapoli.it/im/sh/2tMoALgnZCEO.jpg?u=[REDACTED]
+bLfru2eiMfsd35Kf1MZ2cxUrls2TmhhPyl1d" style=3D"display: block;max-width:100=
+%;" sib_img_id=3D"20"/></td></tr></tbody></table></td></tr></tbody></table>=
+</td></tr></tbody></table></th></tr></tbody></table></td></tr></tbody></tab=
+le><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presenta=
+tion" width=3D"100%" align=3D"center" class=3D"r0-o" style=3D"table-layout:=
+ fixed; width: 100%"><tbody><tr><td class=3D"r26-i" style=3D"background-col=
+or: #00a7e1; padding-right: 10px; padding-left: 10px"><table width=3D"100%"=
+ cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><tb=
+ody><tr><th width=3D"100%" style=3D"font-weight: normal" valign=3D"top" cla=
+ss=3D"r4-c"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D=
+"presentation" width=3D"100%" class=3D"r5-o" style=3D"table-layout: fixed; =
+width: 100%"><tbody><tr><td valign=3D"top" class=3D"r27-i" style=3D"padding=
+-top: 15px; padding-bottom: 15px"><table width=3D"100%" cellspacing=3D"0" c=
+ellpadding=3D"0" border=3D"0" role=3D"presentation"><tbody><tr><td class=3D=
+"r28-c nl2go-default-textstyle" align=3D"left" style=3D"color:#3b3f44;font-=
+family:arial,helvetica,sans-serif;font-size:12.5px;word-break:break-word;ba=
+ckground-color:#00a7e1;text-align:left;line-height:1.4;padding-top:10px;val=
+ign:top"><div><p class=3D"default" id=3D"isPasted" style=3D"margin:0;text-a=
+lign:center"><span style=3D"color: rgb(255, 255, 255);"><strong>Usa il codi=
+ce</strong></span></p><p class=3D"default" style=3D"margin:0;text-align:cen=
+ter"><span style=3D"font-size:36px;color:rgb(255, 255, 255)"><strong>MERRYC=
+HRISTMAS26</strong></span></p></div></td></tr><tr><td class=3D"r29-c" align=
+=3D"center" style=3D"align: center; padding-top: 15px; padding-bottom: 15px=
+; valign: top"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=
+=3D"presentation" width=3D"261" class=3D"r30-o" style=3D"table-layout: fixe=
+d; border-radius: 4px; border-collapse: separate; background-color: #13294b=
+; border-width: 0px; border-color: #13294b; border-style: solid; width: 261=
+px"><tbody><tr><td class=3D"r31-i nl2go-default-textstyle" style=3D"word-br=
+eak:break-word;background-color:#13294b;text-align:center;line-height:1.15;=
+font-family:arial,helvetica,sans-serif;font-style:normal;font-size:19px;col=
+or:#ffffff;padding-top:12px;padding-bottom:12px;border-radius:4px" align=3D=
+"center" valign=3D"top" height=3D"22"><a href=3D"hxxps://r.mkt.sscnapoli.it=
+/[REDACTED]" target=3D"_blank=
+" data-btn=3D"1" style=3D"font-style:normal;font-weight:normal;line-height:=
+1.15;text-decoration:none;word-break:break-word;word-wrap:break-word;displa=
+y:block;-webkit-text-size-adjust:none;font-size:19px;font-family:arial,helv=
+etica,sans-serif;color:#ffffff" class=3D"r32-r default-button" sib_link_id=
+=3D"2" templating=3D"n"><span>Approfittane subito!</span></a></td></tr></tb=
+ody></table></td></tr><tr><td class=3D"r33-c nl2go-default-textstyle" align=
+=3D"left" style=3D"color:#3b3f44;font-family:arial,helvetica,sans-serif;fon=
+t-size:12.5px;word-break:break-word;background-color:#00a7e1;text-align:lef=
+t;line-height:1.4;padding-top:10px;padding-bottom:10px;valign:top"><div><p =
+style=3D"margin:0;text-align:center"><span style=3D"color:rgb(255, 255, 255=
+);font-size:11px;">Sconto a carrello del 15% ad esclusione di:=C2=A0</span>=
+<span style=3D"color: rgb(255, 255, 255); font-size: 11px;"><span style=3D"=
+color: rgb(255, 255, 255);">Maglia Gara Home Authentic 2026/2027</span> - <=
+span style=3D"color: rgb(255, 255, 255);">Maglia Gara Home Euro Authentic M=
+anica Lunga Limited Edition 2026/2027</span> -=C2=A0</span><span style=3D"c=
+olor: rgb(255, 255, 255);"><span style=3D"font-size: 11px;">Collezione </sp=
+an><span style=3D"color: rgb(255, 255, 255); font-size: 11px;">Emporio Arma=
+ni &amp; SSC Napoli - <span style=3D"color: rgb(255, 255, 255);">Calendario=
+ 2027</span></span></span></p></div></td></tr></tbody></table></td></tr></t=
+body></table></th></tr></tbody></table></td></tr></tbody></table><table cel=
+lspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=
+=3D"100%" align=3D"center" class=3D"r0-o" style=3D"table-layout: fixed; wid=
+th: 100%"><tbody><tr><td class=3D"r34-i" style=3D"background-color: #ffffff=
+; padding-top: 20px; padding-bottom: 10px"><table width=3D"100%" cellspacin=
+g=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><tbody><tr><th=
+ width=3D"100%" style=3D"font-weight: normal" valign=3D"top" class=3D"r4-c"=
+><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentati=
+on" width=3D"100%" class=3D"r5-o" style=3D"table-layout: fixed; width: 100%=
+"><tbody><tr><td valign=3D"top" class=3D"r6-i" style=3D"padding-right: 15px=
+; padding-left: 15px"><table width=3D"100%" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" role=3D"presentation"><tbody><tr><td class=3D"r23-c nl2=
+go-default-textstyle" align=3D"left" style=3D"color:#3b3f44;font-family:ari=
+al,helvetica,sans-serif;font-size:12.5px;word-break:break-word;text-align:l=
+eft;line-height:1.4;padding-top:10px;padding-bottom:10px;valign:top"><div><=
+p class=3D"default" id=3D"isPasted" style=3D"margin:0;text-align:center"><s=
+pan style=3D"font-size: 14px; color: rgb(0, 167, 225);"><strong>Un Natale d=
+i emozioni, da vivere con il Napoli nel cuore.</strong></span></p></div></t=
+d></tr></tbody></table></td></tr></tbody></table></th></tr></tbody></table>=
+</td></tr></tbody></table><table cellspacing=3D"0" cellpadding=3D"0" border=
+=3D"0" role=3D"presentation" width=3D"100%" align=3D"center" class=3D"r0-o"=
+ style=3D"table-layout: fixed; width: 100%"><tbody><tr><td class=3D"r18-i" =
+style=3D"background-color: #ffffff"><table width=3D"100%" cellspacing=3D"0"=
+ cellpadding=3D"0" border=3D"0" role=3D"presentation"><tbody><tr><th width=
+=3D"33.33%" style=3D"font-weight: normal" valign=3D"top" class=3D"r4-c"><ta=
+ble cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" =
+width=3D"100%" class=3D"r5-o" style=3D"table-layout: fixed; width: 100%"><t=
+body><tr><td valign=3D"top" class=3D"r6-i" style=3D"padding-right: 2px; pad=
+ding-left: 2px"><table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" b=
+order=3D"0" role=3D"presentation"><tbody><tr><td class=3D"r35-c" align=3D"c=
+enter" style=3D"font-size: 0px; line-height: 0px; padding-top: 15px; paddin=
+g-bottom: 15px; valign: top"><a href=3D"hxxps://r.mkt.sscnapoli.it/mk/cl/f/=
+[REDACTED]" target=3D"_blank" style=
+=3D"color:#0092ff;text-decoration:underline" sib_link_id=3D"3" templating=
+=3D"n"><img src=3D"hxxps://img.mkt.sscnapoli.it/im/sh/PMusHnKEeGQW.jpg?u=[REDACTED]
+92pJLo34vnrQtqmvU9eOfbUdrommAQhnNE9" width=3D"195" border=3D"0" style=3D"di=
+splay: block; width: 100%;" sib_img_id=3D"3"/></a></td></tr></tbody></table=
+></td></tr></tbody></table></th><th width=3D"33.33%" style=3D"font-weight: =
+normal" valign=3D"top" class=3D"r4-c"><table cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" class=3D"r5-o" sty=
+le=3D"table-layout: fixed; width: 100%"><tbody><tr><td valign=3D"top" class=
+=3D"r6-i" style=3D"padding-right: 2px; padding-left: 2px"><table width=3D"1=
+00%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"=
+><tbody><tr><td class=3D"r35-c" align=3D"center" style=3D"font-size: 0px; l=
+ine-height: 0px; padding-top: 15px; padding-bottom: 15px; valign: top"><a h=
+ref=3D"hxxps://r.mkt.sscnapoli.it/mk/cl/f/sh/[REDACTED]=
+6n/gFbEmxhqH4ur" target=3D"_blank" style=3D"color:#0092ff;text-decoration:u=
+nderline" sib_link_id=3D"4" templating=3D"n"><img src=3D"hxxps://img.mkt.ss=
+cnapoli.it/im/sh/mIQAI2HXTnO2.jpg?u=3D92pJLo34vnrQtyZzWMukl5APbyZuxJp34qH" =
+width=3D"195" border=3D"0" style=3D"display: block; width: 100%;" sib_img_i=
+d=3D"4"/></a></td></tr></tbody></table></td></tr></tbody></table></th><th w=
+idth=3D"33.33%" style=3D"font-weight: normal" valign=3D"top" class=3D"r4-c"=
+><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentati=
+on" width=3D"100%" class=3D"r5-o" style=3D"table-layout: fixed; width: 100%=
+"><tbody><tr><td valign=3D"top" class=3D"r6-i" style=3D"padding-right: 2px;=
+ padding-left: 2px"><table width=3D"100%" cellspacing=3D"0" cellpadding=3D"=
+0" border=3D"0" role=3D"presentation"><tbody><tr><td class=3D"r35-c" align=
+=3D"center" style=3D"font-size: 0px; line-height: 0px; padding-top: 15px; p=
+adding-bottom: 15px; valign: top"><a href=3D"hxxps://r.mkt.sscnapoli.it/mk/=
+[REDACTED]-J" target=3D"_blank" st=
+yle=3D"color:#0092ff;text-decoration:underline" sib_link_id=3D"5" templatin=
+g=3D"n"><img src=3D"hxxps://img.mkt.sscnapoli.it/im/sh/SHMkvcqvpMag.jpg?u=
+=3D92pJLo34vnrQu6N3YaB6qYqBM8N3kCwImSP" width=3D"195" border=3D"0" style=3D=
+"display: block; width: 100%;" sib_img_id=3D"5"/></a></td></tr></tbody></ta=
+ble></td></tr></tbody></table></th></tr></tbody></table></td></tr></tbody><=
+/table><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"pres=
+entation" width=3D"100%" align=3D"center" class=3D"r0-o" style=3D"table-lay=
+out: fixed; width: 100%"><tbody><tr><td class=3D"r18-i" style=3D"background=
+-color: #ffffff"><table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" =
+border=3D"0" role=3D"presentation"><tbody><tr><th width=3D"33.33%" style=3D=
+"font-weight: normal" valign=3D"top" class=3D"r4-c"><table cellspacing=3D"0=
+" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" class=
+=3D"r5-o" style=3D"table-layout: fixed; width: 100%"><tbody><tr><td valign=
+=3D"top" class=3D"r6-i" style=3D"padding-right: 2px; padding-left: 2px"><ta=
+ble width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D=
+"presentation"><tbody><tr><td class=3D"r35-c" align=3D"center" style=3D"fon=
+t-size: 0px; line-height: 0px; padding-top: 15px; padding-bottom: 15px; val=
+ign: top"><a href=3D"hxxps://r.mkt.sscnapoli.it/mk/cl/f/sh/[REDACTED]=
+DgibKhJ0Sx61uoL3/0kvEcBe9wf2v" target=3D"_blank" style=3D"color:#0092ff;tex=
+t-decoration:underline" sib_link_id=3D"6" templating=3D"n"><img src=3D"http=
+s://img.mkt.sscnapoli.it/im/sh/_IyrbmDlDhy1.jpg?u=3D92pJLo34vnrQuEA7anRSw2V=
+x6IACX63YU4X" width=3D"195" border=3D"0" style=3D"display: block; width: 10=
+0%;" sib_img_id=3D"6"/></a></td></tr></tbody></table></td></tr></tbody></ta=
+ble></th><th width=3D"33.33%" style=3D"font-weight: normal" valign=3D"top" =
+class=3D"r4-c"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=
+=3D"presentation" width=3D"100%" class=3D"r5-o" style=3D"table-layout: fixe=
+d; width: 100%"><tbody><tr><td valign=3D"top" class=3D"r6-i" style=3D"paddi=
+ng-right: 2px; padding-left: 2px"><table width=3D"100%" cellspacing=3D"0" c=
+ellpadding=3D"0" border=3D"0" role=3D"presentation"><tbody><tr><td class=3D=
+"r35-c" align=3D"center" style=3D"font-size: 0px; line-height: 0px; padding=
+-top: 15px; padding-bottom: 15px; valign: top"><a href=3D"hxxps://r.mkt.ssc=
+napoli.[REDACTED]" target=
+=3D"_blank" style=3D"color:#0092ff;text-decoration:underline" sib_link_id=
+=3D"7" templating=3D"n"><img src=3D"hxxps://img.mkt.sscnapoli.it/im/sh/Wpmx=
+1VubvcI0.jpg?u=3D92pJLo34vnrQuLxBd0hp1WBiqRxLJzAoBgf" width=3D"195" border=
+=3D"0" style=3D"display: block; width: 100%;" sib_img_id=3D"7"/></a></td></=
+tr></tbody></table></td></tr></tbody></table></th><th width=3D"33.33%" styl=
+e=3D"font-weight: normal" valign=3D"top" class=3D"r4-c"><table cellspacing=
+=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" =
+class=3D"r5-o" style=3D"table-layout: fixed; width: 100%"><tbody><tr><td va=
+lign=3D"top" class=3D"r6-i" style=3D"padding-right: 2px; padding-left: 2px"=
+><table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" rol=
+e=3D"presentation"><tbody><tr><td class=3D"r35-c" align=3D"center" style=3D=
+"font-size: 0px; line-height: 0px; padding-top: 15px; padding-bottom: 15px;=
+ valign: top"><a href=3D"hxxps://r.mkt.sscnapoli.it/mk/cl/f/sh/WCPzyXJTZ7vG=
+A98qvrfwsBcakWsGQDZJ/DjuokByULFDk" target=3D"_blank" style=3D"color:#0092ff=
+;text-decoration:underline" sib_link_id=3D"8" templating=3D"n"><img src=3D"=
+hxxps://img.mkt.sscnapoli.it/im/sh/tFGcOauLTjmP.jpg?u=[REDACTED]
+B6zrUabkU6sI3tIn" width=3D"195" border=3D"0" style=3D"display: block; width=
+: 100%;" sib_img_id=3D"8"/></a></td></tr></tbody></table></td></tr></tbody>=
+</table></th></tr></tbody></table></td></tr></tbody></table><table cellspac=
+ing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"100=
+%" align=3D"center" class=3D"r0-o" style=3D"table-layout: fixed; background=
+-color: #d0d0d0; width: 100%"><tbody><tr><th width=3D"100%" style=3D"backgr=
+ound-color: #ffffff; font-weight: normal" valign=3D"top" class=3D"r4-c"><ta=
+ble cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" =
+width=3D"100%" class=3D"r5-o" style=3D"table-layout: fixed; width: 100%"><t=
+body><tr><td valign=3D"top" class=3D"r21-i" style=3D"background-color: #fff=
+fff"><table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0"=
+ role=3D"presentation"><tbody><!--[if !mso]><!-- --><tr><td class=3D"r14-c"=
+ align=3D"center"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" r=
+ole=3D"presentation" width=3D"600" class=3D"r36-o mobshow" style=3D"table-l=
+ayout: fixed; border: none; display: none; float: none; font-size: 0; heigh=
+t: 0; line-height: 0; max-height: 0; mso-hide: all; overflow: hidden; visib=
+ility: hidden; width: 0"><tbody><tr><td class=3D"r16-i" style=3D"background=
+-color: #ffffff; padding-top: 20px; padding-bottom: 20px; height: 2px"><tab=
+le width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"=
+presentation"><tbody><tr><td><table width=3D"100%" height=3D"2" cellspacing=
+=3D"0" cellpadding=3D"0" border=3D"0" class=3D"r16-i" role=3D"presentation"=
+ style=3D"border-top-style: solid; border-top-color: #00a7e1; border-top-wi=
+dth: 2px; background-clip: border-box; font-size: 2px; line-height: 2px"><t=
+body><tr><td height=3D"0" style=3D"font-size: 0px; line-height: 0px;">=C2=
+=AD</td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></=
+table></td></tr><!--<![endif]--><tr><td class=3D"r17-c" align=3D"center" st=
+yle=3D"background-color: #dbdada; padding-top: 20px; padding-bottom: 20px">=
+<table width=3D"100%" height=3D"2" cellspacing=3D"0" cellpadding=3D"0" bord=
+er=3D"0" role=3D"presentation" style=3D"border-top-style: solid; border-top=
+-color: #00a7e1; border-top-width: 2px; background-clip: border-box; font-s=
+ize: 2px; line-height: 2px"><tbody><tr><td height=3D"0" style=3D"font-size:=
+ 0px; line-height: 0px;">=C2=AD</td></tr></tbody></table></td></tr></tbody>=
+</table></td></tr></tbody></table></th></tr></tbody></table><table cellspac=
+ing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"100=
+%" align=3D"center" class=3D"r37-o" style=3D"table-layout: fixed; width: 10=
+0%"><tbody><tr><td class=3D"r10-i" style=3D"background-color: #ffffff; padd=
+ing-top: 20px; padding-right: 10px; padding-bottom: 20px; padding-left: 10p=
+x"><table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" r=
+ole=3D"presentation"><tbody><tr><th width=3D"33.33%" style=3D"font-weight: =
+normal" valign=3D"top" class=3D"r4-c"><table cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" class=3D"r5-o" sty=
+le=3D"table-layout: fixed; width: 100%"><tbody><tr><td valign=3D"top" class=
+=3D"r6-i" style=3D"padding-right: 7px; padding-left: 7px"><table width=3D"1=
+00%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"=
+><tbody><tr><td class=3D"r2-c" align=3D"center"><table cellspacing=3D"0" ce=
+llpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"179" class=3D"r=
+12-o" style=3D"border-collapse: separate; border-radius: 8px; table-layout:=
+ fixed; width: 179px"><tbody><tr><td style=3D"font-size: 0px; line-height: =
+0px; border-radius: 8px" class=3D"r11-i"><img src=3D"hxxps://img.mkt.sscnap=
+oli.it/im/sh/fhO64zGmrb9H.jpg?u=3D92pJLo34vnrQubXJhREXCTXGKlXctlPJauv" widt=
+h=3D"179" border=3D"0" style=3D"display: block; width: 100%; border-radius:=
+ 8px;" sib_img_id=3D"9"/></td></tr></tbody></table></td></tr><tr><td class=
+=3D"r7-c" align=3D"left"><table cellspacing=3D"0" cellpadding=3D"0" border=
+=3D"0" role=3D"presentation" width=3D"100%" class=3D"r38-o" style=3D"table-=
+layout: fixed; width: 100%"><tbody><tr class=3D"nl2go-responsive-hide"><td =
+height=3D"15" style=3D"font-size: 15px; line-height: 15px;">=C2=AD</td></tr=
+><tr><td style=3D"color:#3b3f44;font-family:arial,helvetica,sans-serif;font=
+-size:12.5px;word-break:break-word;text-align:center;line-height:1.5" align=
+=3D"center" valign=3D"top" class=3D"r39-i nl2go-default-textstyle"><div><p =
+class=3D"default" id=3D"isPasted" style=3D"margin:0"><strong><span style=3D=
+"font-size: 12px;">Spedizione con corriere</span></strong></p><p class=3D"d=
+efault" style=3D"margin:0"><strong><span style=3D"font-size: 12px;">espress=
+o in tutto il mondo</span></strong></p></div></td></tr><tr class=3D"nl2go-r=
+esponsive-hide"><td height=3D"15" style=3D"font-size: 15px; line-height: 15=
+px;">=C2=AD</td></tr></tbody></table></td></tr></tbody></table></td></tr></=
+tbody></table></th><th width=3D"33.33%" style=3D"font-weight: normal" valig=
+n=3D"top" class=3D"r4-c"><table cellspacing=3D"0" cellpadding=3D"0" border=
+=3D"0" role=3D"presentation" width=3D"100%" class=3D"r5-o" style=3D"table-l=
+ayout: fixed; width: 100%"><tbody><tr><td valign=3D"top" class=3D"r6-i" sty=
+le=3D"padding-right: 7px; padding-left: 7px"><table width=3D"100%" cellspac=
+ing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><tbody><tr><=
+td class=3D"r2-c" align=3D"center"><table cellspacing=3D"0" cellpadding=3D"=
+0" border=3D"0" role=3D"presentation" width=3D"179" class=3D"r12-o" style=
+=3D"border-collapse: separate; border-radius: 8px; table-layout: fixed; wid=
+th: 179px"><tbody><tr><td style=3D"font-size: 0px; line-height: 0px; border=
+-radius: 8px" class=3D"r11-i"><img src=3D"hxxps://img.mkt.sscnapoli.it/im/s=
+h/7NRJqjIeXnLf.jpg?u=3DbLfru2eiMfsd35CrxKLmGs1C07sgduoIj3PV" width=3D"179" =
+border=3D"0" style=3D"display: block; width: 100%; border-radius: 8px;" sib=
+_img_id=3D"10"/></td></tr></tbody></table></td></tr><tr><td class=3D"r7-c" =
+align=3D"left"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=
+=3D"presentation" width=3D"100%" class=3D"r38-o" style=3D"table-layout: fix=
+ed; width: 100%"><tbody><tr class=3D"nl2go-responsive-hide"><td height=3D"1=
+5" style=3D"font-size: 15px; line-height: 15px;">=C2=AD</td></tr><tr><td st=
+yle=3D"color:#3b3f44;font-family:arial,helvetica,sans-serif;font-size:12.5p=
+x;word-break:break-word;text-align:center;line-height:1.5" align=3D"center"=
+ valign=3D"top" class=3D"r39-i nl2go-default-textstyle"><div><p class=3D"de=
+fault" id=3D"isPasted" style=3D"margin:0"><strong><span style=3D"font-size:=
+ 12px;">Reso entro 14 giorni</span></strong></p><p class=3D"default" style=
+=3D"margin:0"><strong><span style=3D"font-size: 12px;">dall&#39;acquisto</s=
+pan></strong></p></div></td></tr><tr class=3D"nl2go-responsive-hide"><td he=
+ight=3D"15" style=3D"font-size: 15px; line-height: 15px;">=C2=AD</td></tr><=
+/tbody></table></td></tr></tbody></table></td></tr></tbody></table></th><th=
+ width=3D"33.33%" style=3D"font-weight: normal" valign=3D"top" class=3D"r4-=
+c"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presenta=
+tion" width=3D"100%" class=3D"r5-o" style=3D"table-layout: fixed; width: 10=
+0%"><tbody><tr><td valign=3D"top" class=3D"r6-i" style=3D"padding-right: 7p=
+x; padding-left: 7px"><table width=3D"100%" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" role=3D"presentation"><tbody><tr><td class=3D"r2-c" ali=
+gn=3D"center"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=
+=3D"presentation" width=3D"179" class=3D"r12-o" style=3D"border-collapse: s=
+eparate; border-radius: 8px; table-layout: fixed; width: 179px"><tbody><tr>=
+<td style=3D"font-size: 0px; line-height: 0px; border-radius: 8px" class=3D=
+"r11-i"><img src=3D"hxxps://img.mkt.sscnapoli.it/im/sh/7Iw1MrIExx02.jpg?u=
+=3DbLfru2eiMfsd3bNScT7JTUXf8iJavmOFZ8qX" width=3D"179" border=3D"0" style=
+=3D"display: block; width: 100%; border-radius: 8px;" sib_img_id=3D"11"/></=
+td></tr></tbody></table></td></tr><tr><td class=3D"r7-c" align=3D"left"><ta=
+ble cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" =
+width=3D"100%" class=3D"r38-o" style=3D"table-layout: fixed; width: 100%"><=
+tbody><tr class=3D"nl2go-responsive-hide"><td height=3D"15" style=3D"font-s=
+ize: 15px; line-height: 15px;">=C2=AD</td></tr><tr><td style=3D"color:#3b3f=
+44;font-family:arial,helvetica,sans-serif;font-size:12.5px;word-break:break=
+-word;text-align:center;line-height:1.5" align=3D"center" valign=3D"top" cl=
+ass=3D"r39-i nl2go-default-textstyle"><div><p class=3D"default" id=3D"isPas=
+ted" style=3D"margin:0"><strong><span style=3D"font-size: 12px;">Metodi di =
+pagamento sicuri e</span></strong></p><p class=3D"default" style=3D"margin:=
+0"><strong><span style=3D"font-size: 12px;">veloci</span></strong></p></div=
+></td></tr><tr class=3D"nl2go-responsive-hide"><td height=3D"15" style=3D"f=
+ont-size: 15px; line-height: 15px;">=C2=AD</td></tr></tbody></table></td></=
+tr></tbody></table></td></tr></tbody></table></th></tr></tbody></table></td=
+></tr></tbody></table><table cellspacing=3D"0" cellpadding=3D"0" border=3D"=
+0" role=3D"presentation" width=3D"100%" align=3D"center" class=3D"r0-o" sty=
+le=3D"table-layout: fixed; width: 100%"><tbody><tr><td class=3D"r40-i" styl=
+e=3D"background-color: #f7cbcf; padding-top: 10px; padding-bottom: 10px"><t=
+able width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=
+=3D"presentation"><tbody><tr><th width=3D"100%" style=3D"font-weight: norma=
+l" valign=3D"top" class=3D"r4-c"><table cellspacing=3D"0" cellpadding=3D"0"=
+ border=3D"0" role=3D"presentation" width=3D"600" align=3D"center" class=3D=
+"r0-o" style=3D"table-layout: fixed; width: 600px"><tbody><tr><td style=3D"=
+font-size: 0px; line-height: 0px" class=3D"r19-i"><img src=3D"hxxps://img.m=
+kt.sscnapoli.it/im/sh/UW9Aw1Ag3266.png?u=3DbLfru2eiMfsd47Y3Hbsqg748HIkVDdyC=
+PEHZ" width=3D"600" border=3D"0" style=3D"display: block; width: 100%;" sib=
+_img_id=3D"12"/></td></tr></tbody></table></th></tr></tbody></table></td></=
+tr></tbody></table><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" =
+role=3D"presentation" width=3D"100%" align=3D"center" class=3D"r41-o" style=
+=3D"table-layout: fixed; width: 100%"><tbody><tr class=3D"nl2go-responsive-=
+hide"><td height=3D"15" style=3D"font-size: 15px; line-height: 15px;">=C2=
+=AD</td></tr><tr><td class=3D"r42-i" style=3D"background-color: #ffffff; pa=
+dding-top: 8px; padding-right: 5px; padding-bottom: 8px; padding-left: 5px"=
+><table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" rol=
+e=3D"presentation"><tbody><tr><th width=3D"50%" style=3D"font-weight: norma=
+l" valign=3D"top" class=3D"r4-c"><table cellspacing=3D"0" cellpadding=3D"0"=
+ border=3D"0" role=3D"presentation" width=3D"100%" class=3D"r5-o" style=3D"=
+table-layout: fixed; width: 100%"><tbody><tr><td valign=3D"top" class=3D"r6=
+-i" style=3D"padding-right: 15px; padding-left: 15px"><table width=3D"100%"=
+ cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><tb=
+ody><tr><td class=3D"r43-c" align=3D"left"><table cellspacing=3D"0" cellpad=
+ding=3D"0" border=3D"0" role=3D"presentation" width=3D"265" align=3D"left" =
+class=3D"r8-o" style=3D"table-layout: fixed; width: 265px"><tbody><tr><td v=
+align=3D"top"><table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" bor=
+der=3D"0" role=3D"presentation"><tbody><tr><td class=3D"r43-c" align=3D"lef=
+t" style=3D"display: inline-block;"><table cellspacing=3D"0" cellpadding=3D=
+"0" border=3D"0" role=3D"presentation" width=3D"265" align=3D"left" class=
+=3D"r8-o" style=3D"table-layout: fixed; width: 265px"><tbody><tr><td class=
+=3D"r44-i" style=3D"padding-right: 193px"><table width=3D"100%" cellspacing=
+=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><tbody><tr><th =
+width=3D"40" style=3D"font-weight: normal" class=3D"r45-c mobshow resp-tabl=
+e"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presenta=
+tion" width=3D"100%" class=3D"r46-o" style=3D"table-layout: fixed; width: 1=
+00%"><tbody><tr><td style=3D"font-size: 0px; line-height: 0px; padding-top:=
+ 5px; padding-bottom: 5px" class=3D"r47-i"><img src=3D"hxxps://img.mkt.sscn=
+apoli.it/im/sh/Z3Z-8qkUEBW3.png?u=3DbLfru2eiMfsd4didwkeNsjabPtBPVVY9FJib" w=
+idth=3D"32" border=3D"0" style=3D"display: block; width: 100%;" sib_img_id=
+=3D"13"/></td><td style=3D"font-size: 0px; line-height: 1px;" width=3D"8" c=
+lass=3D"nl2go-responsive-hide">=C2=AD</td></tr></tbody></table></th><th wid=
+th=3D"32" style=3D"font-weight: normal" class=3D"r45-c mobshow resp-table">=
+<table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentatio=
+n" width=3D"100%" class=3D"r48-o" style=3D"table-layout: fixed; width: 100%=
+"><tbody><tr><td style=3D"font-size: 0px; line-height: 0px; padding-top: 5p=
+x; padding-bottom: 5px" class=3D"r47-i"><img src=3D"hxxps://img.mkt.sscnapo=
+li.it/im/sh/mFc6k9S_r-LR.png?u=3DbLfru2eiMfsd59tEbtPv5M74YTcJnN865P9d" widt=
+h=3D"32" border=3D"0" style=3D"display: block; width: 100%;" sib_img_id=3D"=
+14"/></td></tr></tbody></table></th></tr></tbody></table></td></tr></tbody>=
+</table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbo=
+dy></table></td></tr></tbody></table></th><th width=3D"50%" style=3D"font-w=
+eight: normal" valign=3D"top" class=3D"r4-c"><table cellspacing=3D"0" cellp=
+adding=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" class=3D"r5-=
+o" style=3D"table-layout: fixed; width: 100%"><tbody><tr><td valign=3D"top"=
+ class=3D"r6-i" style=3D"padding-right: 15px; padding-left: 15px"><table wi=
+dth=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"prese=
+ntation"><tbody><tr><td class=3D"r49-c" align=3D"right"><table cellspacing=
+=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"265" a=
+lign=3D"right" class=3D"r50-o" style=3D"table-layout: fixed; width: 265px">=
+<tbody><tr><td valign=3D"top"><table width=3D"100%" cellspacing=3D"0" cellp=
+adding=3D"0" border=3D"0" role=3D"presentation"><tbody><tr><td class=3D"r49=
+-c" align=3D"right" style=3D"display: inline-block;"><table cellspacing=3D"=
+0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"265" align=
+=3D"right" class=3D"r50-o" style=3D"table-layout: fixed; width: 265px"><tbo=
+dy><tr><td class=3D"r44-i" style=3D"padding-left: 33px"><table width=3D"100=
+%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><=
+tbody><tr><th width=3D"40" style=3D"font-weight: normal" class=3D"r45-c mob=
+show resp-table"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" ro=
+le=3D"presentation" width=3D"100%" class=3D"r46-o" style=3D"table-layout: f=
+ixed; width: 100%"><tbody><tr><td style=3D"font-size: 0px; line-height: 0px=
+; padding-top: 5px; padding-bottom: 5px" class=3D"r47-i"><img src=3D"https:=
+//img.mkt.sscnapoli.it/im/sh/ay86dUK9fnjJ.png?u=3DbLfru2eiMfsd5g3pH2BSHydXh=
+43E5Ei2vUaf" width=3D"32" border=3D"0" style=3D"display: block; width: 100%=
+;" sib_img_id=3D"15"/></td><td style=3D"font-size: 0px; line-height: 1px;" =
+width=3D"8" class=3D"nl2go-responsive-hide">=C2=AD</td></tr></tbody></table=
+></th><th width=3D"40" style=3D"font-weight: normal" class=3D"r45-c mobshow=
+ resp-table"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=
+=3D"presentation" width=3D"100%" class=3D"r46-o" style=3D"table-layout: fix=
+ed; width: 100%"><tbody><tr><td style=3D"font-size: 0px; line-height: 0px; =
+padding-top: 5px; padding-bottom: 5px" class=3D"r47-i"><img src=3D"hxxps://=
+img.mkt.sscnapoli.it/im/sh/WLrnzD2tmYAW.png?u=3DbLfru2eiMfsd6CEPwAwzUbA0peU=
+8N6Hzla1h" width=3D"32" border=3D"0" style=3D"display: block; width: 100%;"=
+ sib_img_id=3D"16"/></td><td style=3D"font-size: 0px; line-height: 1px;" wi=
+dth=3D"8" class=3D"nl2go-responsive-hide">=C2=AD</td></tr></tbody></table><=
+/th><th width=3D"40" style=3D"font-weight: normal" class=3D"r45-c mobshow r=
+esp-table"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"=
+presentation" width=3D"100%" class=3D"r46-o" style=3D"table-layout: fixed; =
+width: 100%"><tbody><tr><td style=3D"font-size: 0px; line-height: 0px; padd=
+ing-top: 5px; padding-bottom: 5px" class=3D"r47-i"><img src=3D"hxxps://img.=
+mkt.sscnapoli.it/im/sh/nBG_mIp2ezM9.png?u=3DbLfru2eiMfsd6iP0bJiWhDgTyEv2exr=
+wbfSj" width=3D"32" border=3D"0" style=3D"display: block; width: 100%;" sib=
+_img_id=3D"17"/></td><td style=3D"font-size: 0px; line-height: 1px;" width=
+=3D"8" class=3D"nl2go-responsive-hide">=C2=AD</td></tr></tbody></table></th=
+><th width=3D"40" style=3D"font-weight: normal" class=3D"r45-c mobshow resp=
+-table"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"pre=
+sentation" width=3D"100%" class=3D"r46-o" style=3D"table-layout: fixed; wid=
+th: 100%"><tbody><tr><td style=3D"font-size: 0px; line-height: 0px; padding=
+-top: 5px; padding-bottom: 5px" class=3D"r47-i"><img src=3D"hxxps://img.mkt=
+.sscnapoli.it/im/sh/zNQoW16sb1HK.png?u=3DbLfru2eiMfsd7EZbGSU3tqCx6pLwwpRtRk=
+tl" width=3D"32" border=3D"0" style=3D"display: block; width: 100%;" sib_im=
+g_id=3D"18"/></td><td style=3D"font-size: 0px; line-height: 1px;" width=3D"=
+8" class=3D"nl2go-responsive-hide">=C2=AD</td></tr></tbody></table></th><th=
+ width=3D"40" style=3D"font-weight: normal" class=3D"r45-c mobshow resp-tab=
+le"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"present=
+ation" width=3D"100%" class=3D"r46-o" style=3D"table-layout: fixed; width: =
+100%"><tbody><tr><td style=3D"font-size: 0px; line-height: 0px; padding-top=
+: 5px; padding-bottom: 5px" class=3D"r47-i"><img src=3D"hxxps://img.mkt.ssc=
+napoli.it/im/sh/Z3Z-8qkUEBW3.png?u=3DbLfru2eiMfsd4didwkeNsjabPtBPVVY9FJib" =
+width=3D"32" border=3D"0" style=3D"display: block; width: 100%;" sib_img_id=
+=3D"13"/></td><td style=3D"font-size: 0px; line-height: 1px;" width=3D"8" c=
+lass=3D"nl2go-responsive-hide">=C2=AD</td></tr></tbody></table></th><th wid=
+th=3D"32" style=3D"font-weight: normal" class=3D"r45-c mobshow resp-table">=
+<table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentatio=
+n" width=3D"100%" class=3D"r48-o" style=3D"table-layout: fixed; width: 100%=
+"><tbody><tr><td style=3D"font-size: 0px; line-height: 0px; padding-top: 5p=
+x; padding-bottom: 5px" class=3D"r47-i"><img src=3D"hxxps://img.mkt.sscnapo=
+li.it/im/sh/mFc6k9S_r-LR.png?u=3DbLfru2eiMfsd59tEbtPv5M74YTcJnN865P9d" widt=
+h=3D"32" border=3D"0" style=3D"display: block; width: 100%;" sib_img_id=3D"=
+14"/></td></tr></tbody></table></th></tr></tbody></table></td></tr></tbody>=
+</table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbo=
+dy></table></td></tr></tbody></table></th></tr></tbody></table></td></tr></=
+tbody></table><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=
+=3D"presentation" width=3D"100%" align=3D"center" class=3D"r0-o" style=3D"t=
+able-layout: fixed; width: 100%"><tbody><tr><td class=3D"r3-i" style=3D"bac=
+kground-color: #dbdada; padding-top: 20px; padding-bottom: 20px"><table wid=
+th=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presen=
+tation"><tbody><tr><th width=3D"100%" style=3D"font-weight: normal" valign=
+=3D"top" class=3D"r4-c"><table cellspacing=3D"0" cellpadding=3D"0" border=
+=3D"0" role=3D"presentation" width=3D"100%" class=3D"r5-o" style=3D"table-l=
+ayout: fixed; width: 100%"><tbody><tr><td valign=3D"top" class=3D"r6-i" sty=
+le=3D"padding-right: 15px; padding-left: 15px"><table width=3D"100%" cellsp=
+acing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><tbody><tr=
+><td class=3D"r7-c" align=3D"left"><table cellspacing=3D"0" cellpadding=3D"=
+0" border=3D"0" role=3D"presentation" width=3D"100%" class=3D"r8-o" style=
+=3D"table-layout: fixed; width: 100%"><tbody><tr><td style=3D"color:#3b3f44=
+;font-family:arial,helvetica,sans-serif;font-size:12.5px;line-height:1;word=
+-break:break-word;text-align:center;padding-top:15px;padding-bottom:15px" a=
+lign=3D"center" valign=3D"top" class=3D"r9-i nl2go-default-textstyle"><div>=
+<p class=3D"default" id=3D"isPasted" style=3D"margin:0">Ricevi questa mail =
+perch=C3=A9 ti sei registrato tramite il sito <a data-fr-linked=3D"true" hr=
+ef=3D"hxxps://r.mkt.sscnapoli.it/mk/cl/f/sh/[REDACTED]=
+R/ZQE1nvcBiggW" style=3D"color:#0092ff;text-decoration:underline" sib_link_=
+id=3D"9" templating=3D"n">www.sscnapoli.it</a> o l&#39;app ufficiale di</p>=
+<p class=3D"default" style=3D"margin:0">SSC Napoli. Se non desideri pi=C3=
+=B9 ricevere nostre comunicazioni, <a href=3D"hxxps://r.mkt.sscnapoli.it/mk=
+/[REDACTED]" type=3D"unsubscrib=
+eLink" target=3D"_blank" rel=3D"noopener noreferrer" style=3D"color:#0092ff=
+;text-decoration:underline">clicca qui</a></p></div></td></tr></tbody></tab=
+le></td></tr><tr><td class=3D"r7-c" align=3D"left"><table cellspacing=3D"0"=
+ cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" class=
+=3D"r51-o" style=3D"table-layout: fixed; width: 100%"><tbody><tr><td style=
+=3D"color:#3b3f44;font-family:arial,helvetica,sans-serif;font-size:12.5px;l=
+ine-height:1;word-break:break-word;text-align:center;padding-top:15px;paddi=
+ng-bottom:15px" align=3D"center" valign=3D"top" class=3D"r9-i nl2go-default=
+-textstyle"><div><p class=3D"default" id=3D"isPasted" style=3D"margin:0">=
+=C2=A9 2025 S.S.C. NAPOLI S.p.A., Via del Maio di Porto, 9 80133 Napoli Ita=
+lia</p><p class=3D"default" style=3D"margin:0">P. IVA 04855461218</p></div>=
+</td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></tab=
+le></th></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></=
+table></td></tr></tbody></table>   </body></html>
+
+---------?=_71448-7296546595906--
