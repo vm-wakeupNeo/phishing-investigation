@@ -27,12 +27,10 @@ Il destinatario nel campione è già anonimizzato come `phishing@pot`. Il messag
 
 ## IOC
 
-| Indicatore | Tipo |
-|---|---|
-| `amz@fareast[.]com[.]sg` | mittente |
-| `77[.]32[.]148[.]40` | IP di invio, infrastruttura condivisa Brevo |
-| `chdgiei[.]r[.]bh[.]d[.]sendibt3[.]com` | dominio dei link |
-| `efb20b84b41776dbc0038a5279e07ab6e1a3768f95ff41afcd06a51777aa7c6f` | SHA-256 del campione originale |
+- **mittente:** `amz@fareast[.]com[.]sg`
+- **IP di invio, infrastruttura condivisa Brevo:** `77[.]32[.]148[.]40`
+- **dominio dei link:** `chdgiei[.]r[.]bh[.]d[.]sendibt3[.]com`
+- **SHA-256 del campione originale:** `efb20b84b41776dbc0038a5279e07ab6e1a3768f95ff41afcd06a51777aa7c6f`
 
 ## Riproduzione in sicurezza
 

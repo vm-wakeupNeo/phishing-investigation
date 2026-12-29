@@ -26,19 +26,17 @@ grep -a -i -E -A3 '^(from|to|subject|date|reply-to|return-path|message-id|receiv
 grep -a -i -E -A3 '^(received|reply-to):' sample-3611.eml
 ```
 
-| Campo | Valore |
-|---|---|
-| From | Amazon Help Center <amz@fareast[.]com[.]sg> |
-| To | phishing@pot (destinatario già anonimizzato nel campione) |
-| Subject | [ACTION REQUEST] You have been red flagged for violating our terms |
-| Data | 15 dicembre 2023, 00:43:28 UTC |
-| Return-Path | bounces-93450922-amz=fareast[.]com[.]sg@hn[.]d[.]sender-sib[.]com |
-| IP di invio | 77[.]32[.]148[.]40 (hn[.]d[.]sender-sib[.]com) |
-| Message-ID | 202312150043.82962697325@smtp-relay[.]mailin[.]fr |
-| SPF | pass (smtp.mailfrom=hn[.]d[.]sender-sib[.]com) |
-| DKIM | pass (header.d=email[.]myghs[.]com) |
-| DMARC | **fail** (header.from=fareast[.]com[.]sg) |
-| Reply-To | non presente negli output analizzati |
+- **From:** Amazon Help Center <amz@fareast[.]com[.]sg>
+- **To:** phishing@pot (destinatario già anonimizzato nel campione)
+- **Subject:** [ACTION REQUEST] You have been red flagged for violating our terms
+- **Data:** 15 dicembre 2023, 00:43:28 UTC
+- **Return-Path:** bounces-93450922-amz=fareast[.]com[.]sg@hn[.]d[.]sender-sib[.]com
+- **IP di invio:** 77[.]32[.]148[.]40 (hn[.]d[.]sender-sib[.]com)
+- **Message-ID:** 202312150043.82962697325@smtp-relay[.]mailin[.]fr
+- **SPF:** pass (smtp.mailfrom=hn[.]d[.]sender-sib[.]com)
+- **DKIM:** pass (header.d=email[.]myghs[.]com)
+- **DMARC:** **fail** (header.from=fareast[.]com[.]sg)
+- **Reply-To:** non presente negli output analizzati
 
 Il percorso `Received`, letto dal basso verso l’alto, mostra la consegna da `hn[.]d[.]sender-sib[.]com` (77[.]32[.]148[.]40) ai server di protezione Microsoft, seguita da passaggi interni fino alla casella. Il punto decisivo è l’allineamento: SPF e DKIM risultano validi per domini dell’infrastruttura di invio, non per il dominio dichiarato nel From; per questo DMARC fallisce.
 
@@ -82,11 +80,9 @@ for u in sorted(urls):
 
 Le verifiche di reputazione sono state registrate il 23 dicembre 2026. I risultati vanno letti con i loro limiti temporali: descrivono ciò che gli strumenti mostravano in quel momento e, in alcuni casi, analisi o segnalazioni di anni precedenti.
 
-| Strumento | Indicatore | Risultato |
-|---|---|---|
-| VirusTotal | dominio di tracciamento | 0/95; ultima analisi circa due anni prima dell’osservazione |
-| urlscan.io | dominio di tracciamento | scansione pubblica già esistente, non avviata durante l’investigazione; infrastruttura Brevo a Parigi, nessuna classificazione |
-| AbuseIPDB | 77[.]32[.]148[.]40 | confidence 0%, 16 segnalazioni, ultima circa tre anni prima dell’osservazione |
+- **VirusTotal (`dominio di tracciamento`):** 0/95; ultima analisi circa due anni prima dell’osservazione
+- **urlscan.io (`dominio di tracciamento`):** scansione pubblica già esistente, non avviata durante l’investigazione; infrastruttura Brevo a Parigi, nessuna classificazione
+- **AbuseIPDB (`77[.]32[.]148[.]40`):** confidence 0%, 16 segnalazioni, ultima circa tre anni prima dell’osservazione
 
 Questi esiti non riabilitano il messaggio: un’infrastruttura legittima può essere abusata, i domini di tracciamento possono essere condivisi e una reputazione pulita o datata non dimostra che il contenuto sia autentico.
 
@@ -103,12 +99,10 @@ Questi esiti non riabilitano il messaggio: un’infrastruttura legittima può es
 **Verdetto: phishing.**  
 **Azione consigliata: block e report.**
 
-| IOC | Tipo |
-|---|---|
-| amz@fareast[.]com[.]sg | mittente |
-| 77[.]32[.]148[.]40 | IP di invio, infrastruttura condivisa Brevo |
-| chdgiei[.]r[.]bh[.]d[.]sendibt3[.]com | dominio dei link |
-| efb20b84b41776dbc0038a5279e07ab6e1a3768f95ff41afcd06a51777aa7c6f | SHA-256 del campione originale |
+- **mittente:** `amz@fareast[.]com[.]sg`
+- **IP di invio, infrastruttura condivisa Brevo:** `77[.]32[.]148[.]40`
+- **dominio dei link:** `chdgiei[.]r[.]bh[.]d[.]sendibt3[.]com`
+- **SHA-256 del campione originale:** `efb20b84b41776dbc0038a5279e07ab6e1a3768f95ff41afcd06a51777aa7c6f`
 
 - **Block:** mittente e link specifici; valutare con cautela il blocco dell’IP o di interi domini condivisi.
 - **Report:** segnalare l’abuso a Brevo e l’impersonificazione ad Amazon tramite i canali ufficiali.
