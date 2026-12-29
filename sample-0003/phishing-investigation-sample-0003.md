@@ -24,19 +24,17 @@ grep -a -i -E -A3 '^(from|subject|date|reply-to|return-path|authentication-resul
 grep -a -i -o -E '(dkim|dmarc|spf|header\.d|header\.from|smtp\.mailfrom)=[^; ]+' sample-0003.eml
 ```
 
-| Campo | Valore |
-|---|---|
-| From | SSC Napoli <noreply@sscnapoli.it> |
-| To | destinatario oscurato |
-| Subject | 🎄 Buon Natale, tifosi Azzurri! |
-| Data | 24 dicembre 2026, 23:07:11 +0000 |
-| Return-Path | noreply@mkt.sscnapoli.it |
-| Reply-To | sscnapoli@silencio.dev |
-| IP di invio | 213.32.138.56 (mkt.sscnapoli.it) |
-| X-Mailer | Sendinblue |
-| SPF | pass (smtp.mailfrom=noreply@mkt.sscnapoli.it) |
-| DKIM | pass (header.i=@sscnapoli.it); pass (header.i=@sendib.com) |
-| DMARC | pass (header.from=sscnapoli.it) |
+- **From:** SSC Napoli <noreply@sscnapoli.it>
+- **To:** destinatario oscurato
+- **Subject:** 🎄 Buon Natale, tifosi Azzurri!
+- **Data:** 24 dicembre 2026, 23:07:11 +0000
+- **Return-Path:** noreply@mkt.sscnapoli.it
+- **Reply-To:** sscnapoli@silencio.dev
+- **IP di invio:** 213.32.138.56 (mkt.sscnapoli.it)
+- **X-Mailer:** Sendinblue
+- **SPF:** pass (smtp.mailfrom=noreply@mkt.sscnapoli.it)
+- **DKIM:** pass (header.i=@sscnapoli.it); pass (header.i=@sendib.com)
+- **DMARC:** pass (header.from=sscnapoli.it)
 
 Il percorso `Received` mostra la consegna da `mkt.sscnapoli.it` (213.32.138.56) ai server Google. Mittente, Return-Path e dominio autenticato sono coerenti: SPF e DKIM passano per il dominio ufficiale e un suo sottodominio di marketing, e DMARC risulta allineato con il From `sscnapoli.it`. L’unico elemento da registrare è il Reply-To su un dominio diverso (`silencio.dev`), compatibile con la gestione esterna della newsletter e non sufficiente, da solo, a ribaltare il quadro.
 
