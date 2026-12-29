@@ -26,13 +26,11 @@ Il messaggio minaccia la cancellazione di foto e file per spingere al rinnovo di
 
 ## IOC
 
-| Indicatore | Tipo |
-|---|---|
-| `alert-439-839362@cetqi[.]bmf` | mittente |
-| `yogurttoward[.]biz[.]ua` | dominio tecnico di invio (Return-Path/DKIM) |
-| `78[.]153[.]140[.]81` | IP di invio, infrastruttura data center |
-| `storage[.]googleapis[.]com` (URL specifici) | hosting dei link, da non bloccare per intero |
-| `d1e3e9afb27832cfc84b0ddf4cf2efaf50b207bc55f6f3d41faebcd34ba3affc` | SHA-256 del campione originale |
+- **mittente:** `alert-439-839362@cetqi[.]bmf`
+- **dominio tecnico di invio (Return-Path/DKIM):** `yogurttoward[.]biz[.]ua`
+- **IP di invio, infrastruttura data center:** `78[.]153[.]140[.]81`
+- **hosting dei link, da non bloccare per intero:** `storage[.]googleapis[.]com` (URL specifici)
+- **SHA-256 del campione originale:** `d1e3e9afb27832cfc84b0ddf4cf2efaf50b207bc55f6f3d41faebcd34ba3affc`
 
 ## Riproduzione in sicurezza
 

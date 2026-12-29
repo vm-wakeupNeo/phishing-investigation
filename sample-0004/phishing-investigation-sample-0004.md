@@ -25,18 +25,16 @@ grep -a -i -E -A3 '^(from|subject|date|reply-to|return-path|authentication-resul
 less sample-0004.eml
 ```
 
-| Campo | Valore |
-|---|---|
-| From | Payment_Declined <alert-439-839362@cetqi[.]bmf> |
-| To | destinatario oscurato; l’header To riporta un indirizzo anomalo, diverso dalla casella di consegna |
-| Subject | Sorry [destinatario oscurato] , We Have To Suspend Your Account Today ! 22-12-2026 |
-| Data | 22 dicembre 2026, 17:15:03 +0000 |
-| Return-Path | [utente]@one[.]ass0033[.]yogurttoward[.]biz[.]ua |
-| Reply-To | non presente negli header analizzati |
-| IP di invio | 78[.]153[.]140[.]81 |
-| SPF | pass (smtp.mailfrom sul dominio yogurttoward[.]biz[.]ua) |
-| DKIM | pass (header.i su un sottodominio di yogurttoward[.]biz[.]ua) |
-| DMARC | nessun risultato riportato in Authentication-Results |
+- **From:** Payment_Declined <alert-439-839362@cetqi[.]bmf>
+- **To:** destinatario oscurato; l’header To riporta un indirizzo anomalo, diverso dalla casella di consegna
+- **Subject:** Sorry [destinatario oscurato] , We Have To Suspend Your Account Today ! 22-12-2026
+- **Data:** 22 dicembre 2026, 17:15:03 +0000
+- **Return-Path:** [utente]@one[.]ass0033[.]yogurttoward[.]biz[.]ua
+- **Reply-To:** non presente negli header analizzati
+- **IP di invio:** 78[.]153[.]140[.]81
+- **SPF:** pass (smtp.mailfrom sul dominio yogurttoward[.]biz[.]ua)
+- **DKIM:** pass (header.i su un sottodominio di yogurttoward[.]biz[.]ua)
+- **DMARC:** nessun risultato riportato in Authentication-Results
 
 Il primo `Received` affidabile mostra la consegna ai server Google dall’IP 78[.]153[.]140[.]81, con hostname dichiarato incoerente rispetto al provider. SPF e DKIM passano, ma autenticano il dominio tecnico dell’infrastruttura di invio, non un fornitore di cloud storage riconoscibile: il From usa un dominio estraneo e privo di significato (`cetqi[.]bmf`), il Return-Path un altro dominio ancora, e per DMARC non è riportato alcun esito. Negli header compaiono anche elementi che imitano servizi di mailing noti (tag e identificativi in stile Mailgun/Substack) e righe `Received` inferiori incoerenti con il percorso di consegna: segnali di un’infrastruttura costruita per sembrare legittima.
 
@@ -64,10 +62,8 @@ I 3 URL unici puntano a un servizio di hosting cloud legittimo ma abusabile da c
 
 Le verifiche di reputazione dell’IP di invio sono state registrate il 26 dicembre 2026.
 
-| Strumento | Indicatore | Risultato |
-|---|---|---|
-| VirusTotal | 78[.]153[.]140[.]81 | 1/92 vendor lo segnala come malevolo; altri motori indicano spam o sospetto; AS202306 Hostglobal.plus, Regno Unito; ultima analisi circa 11 giorni prima dell’osservazione |
-| AbuseIPDB | 78[.]153[.]140[.]81 | confidence 0%, nessuna segnalazione, “not found in database”; HOSTGLOBAL.PLUS LTD, Londra, usage type Data Center/Web Hosting/Transit |
+- **VirusTotal (`78[.]153[.]140[.]81`):** 1/92 vendor lo segnala come malevolo; altri motori indicano spam o sospetto; AS202306 Hostglobal.plus, Regno Unito; ultima analisi circa 11 giorni prima dell’osservazione
+- **AbuseIPDB (`78[.]153[.]140[.]81`):** confidence 0%, nessuna segnalazione, “not found in database”; HOSTGLOBAL.PLUS LTD, Londra, usage type Data Center/Web Hosting/Transit
 
 L’hostname associato all’IP richiama un brand noto ma è incoerente con il provider che lo ospita. La reputazione quasi pulita non riabilita il messaggio: l’IP appartiene a infrastruttura data center, può essere condiviso o riassegnato, e l’assenza di segnalazioni non dimostra l’autenticità del contenuto.
 
@@ -84,13 +80,11 @@ L’hostname associato all’IP richiama un brand noto ma è incoerente con il p
 **Verdetto: phishing.**  
 **Azione consigliata: block e report.**
 
-| IOC | Tipo |
-|---|---|
-| alert-439-839362@cetqi[.]bmf | mittente |
-| yogurttoward[.]biz[.]ua | dominio tecnico di invio (Return-Path/DKIM) |
-| 78[.]153[.]140[.]81 | IP di invio, infrastruttura data center |
-| storage[.]googleapis[.]com (URL specifici) | hosting dei link, da non bloccare per intero |
-| d1e3e9afb27832cfc84b0ddf4cf2efaf50b207bc55f6f3d41faebcd34ba3affc | SHA-256 del campione originale |
+- **mittente:** `alert-439-839362@cetqi[.]bmf`
+- **dominio tecnico di invio (Return-Path/DKIM):** `yogurttoward[.]biz[.]ua`
+- **IP di invio, infrastruttura data center:** `78[.]153[.]140[.]81`
+- **hosting dei link, da non bloccare per intero:** `storage[.]googleapis[.]com (URL specifici)`
+- **SHA-256 del campione originale:** `d1e3e9afb27832cfc84b0ddf4cf2efaf50b207bc55f6f3d41faebcd34ba3affc`
 
 - **Block:** mittente, dominio tecnico e URL specifici; valutare con cautela il blocco dell’IP data center condiviso.
 - **Report:** segnalare l’abuso ai provider dell’infrastruttura di invio e dell’hosting dei link; in ambito aziendale cercare altri destinatari e verificare eventuali click o inserimenti di dati.
