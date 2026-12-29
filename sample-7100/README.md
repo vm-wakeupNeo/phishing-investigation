@@ -25,13 +25,11 @@ Il destinatario nel campione è già anonimizzato come `phishing@pot`. Il messag
 
 ## IOC
 
-| Indicatore | Tipo |
-|---|---|
-| `aalibabu210@gmail[.]com` | account mittente |
-| `855[-]613[-]5417` | numero telefonico indicato nel corpo |
-| `Dyd8130Lg` | riferimento fattura/ordine |
-| `43[.]156[.]52[.]95` | IP di submission autenticata, infrastruttura Tencent |
-| `04764b6061962f0a5eafb53ef587b11a65c95b419dd546b9eb6de876e7ce0f4e` | SHA-256 del campione originale |
+- **account mittente:** `aalibabu210@gmail[.]com`
+- **numero telefonico indicato nel corpo:** `855[-]613[-]5417`
+- **riferimento fattura/ordine:** `Dyd8130Lg`
+- **IP di submission autenticata, infrastruttura Tencent:** `43[.]156[.]52[.]95`
+- **SHA-256 del campione originale:** `04764b6061962f0a5eafb53ef587b11a65c95b419dd546b9eb6de876e7ce0f4e`
 
 ## Riproduzione in sicurezza
 
